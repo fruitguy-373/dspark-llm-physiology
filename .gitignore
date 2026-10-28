@@ -1,0 +1,16 @@
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+# Generated figures and tables (re-created by running the code)
+output/
+# Not public: response files (contain model responses), manuscript, internal notes
+d-spark_batch_results_*.csv
+COMEIN*.docx
+paper_notes*.md
+# Not public: individual human ratings
+data/tidy_human_eval.csv
+.env*
+# Answer-generation app: response exports and installed packages
+app/result/
+node_modules/
