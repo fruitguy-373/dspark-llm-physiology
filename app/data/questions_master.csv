@@ -1,0 +1,138 @@
+﻿question_id,question_type,part,question,choices,source_file,source_values
+SA01,서술형,소화기,1. 샘에서 침 분비 속도가 증가할 때 타액 내 중탄산염(HCO₃⁻) 농도는 증가하는 반면 칼륨(K⁺) 농도는 감소하는 것으로 알려져 있습니다. 동일한 관세포(ductal cell)에서 재흡수 및 분비가 일어나는 이온임에도 불구하고 왜 중탄산염 농도는 감소하지 않고 오히려 증가하는 것일까요?,,Q&A.docx,
+SA02,서술형,소화기,2. 담즙산(bile salts)이 지방 소화 및 흡수 과정에서 수행하는 역할을 단계별로 설명해 주세요.,,Q&A.docx,
+SA03,서술형,순환기,3. 국소 재진입(local reentry)과 광범위 재진입(global reentry)이 심장의 전기적 활성과 부정맥 발생 위험에 미치는 영향이 서로 다른 이유는 무엇인가요?,,Q&A.docx,
+SA04,서술형,순환기,4. 심근경색 이후 병적 Q파(pathologic Q wave)가 심전도에서 지속적으로 관찰되는 이유는 무엇인가요?,,Q&A.docx,
+SA05,서술형,호흡기,5. 무기폐(atelectasis)와 폐기종(emphysema)의 병태생리학적 차이는 무엇인가요?,,Q&A.docx,
+SA06,서술형,호흡기,6. 폐와 흉벽의 이완 압력–용적 곡선(Relaxation pressure–volume curve of the lung and chest wall)의 의미와 해석을 쉽게 설명해 주세요.,,Q&A.docx,
+SA07,서술형,신장,7. 말단비대증(acromegaly)과 같이 성장호르몬 분비가 병적으로 증가한 상태에서 도파민(dopamine)이 성장호르몬 분비를 억제할 수 있는 이유는 무엇인가요?,,Q&A.docx,
+SA08,서술형,신장,8. 혈청 알부민(serum albumin) 농도가 증가할 때 총 칼슘(total calcium) 농도가 감소하는 것처럼 보이는 이유는 무엇인가요?,,Q&A.docx,
+SA09,서술형,내분비,9. 신장에서 수분과 나트륨 항상성(water and sodium homeostasis)을 조절하는 주요 조절 인자(regulatory factors)가 각각 어떤 생리적 자극에 의해 활성화 또는 분비되며 신세뇨관에서 어떤 작용을 하는지 정리해 주세요. 또한 하나의 조절 인자가 여러 자극에 의해 활성화되거나 여러 생리적 효과를 나타내는 경우 그중 주요 작용(primary effect)과 부수적 작용(secondary effects)을 구분하여 설명해 주세요.,,Q&A.docx,
+SA10,서술형,내분비,10. 중추성 요붕증(central diabetes insipidus)과 신성 요붕증(nephrogenic diabetes insipidus)의 병태생리학적 차이는 무엇인가요?,,Q&A.docx,
+MC01,객관식,소화기,다음 중 위장관 autonomous nervous system과 관련 없는 것은?,"A. Medulla oblongata에서 기원한 vagus nerve가 위장관 운동을 촉진한다.
+B. Sympathetic nerve는 paravertebral ganglia을 통과하여 prevertebral sympathetic ganglia로 이동한다.
+C. Prevertebral sympathetic ganglia는 celiac, superior mesenteric, inferior mesenteric가 있다.
+D. Pelvic nerve는 주로 대장에 작용한다.
+E. Sympathetic nerve는 thoracolumbar region (T3~L5)에서 기원한다.",Q&A.xlsx:Sheet1,6; 6; 6; 6
+MC02,객관식,소화기,다음 중 담즙에 관한 설명으로 옳지 않은 것은?,"A. 담즙은 hepatocyte에서만 생성되어 담낭에 저장되어 농축된다.
+B. 담즙의 주요 작용은 지방 유화이다.
+C. Bile acid에 glycine 및 taurine이 결합하여 bile salt 형성 시 micelle 형성이 더 잘된다.
+D. 담즙은 회장말단에서 대부분 재흡수 된다.
+E. 간문맥을 통해 담즙은 간으로 복귀한다.",Q&A.xlsx:Sheet1,23; 23; 23; 23
+MC03,객관식,소화기,다음 중 enteric nervous system과 관련 없는 것은?,"A. Myenteric plexus는 circular and longitudinal muscle layer사이에 존재한다.
+B. Myenteric plexus는 esophagus에서 anus까지의 motility를 조절한다.
+C. Intestinofugal neuron은 prevertebral sympathetic ganglia를 주행하여 entero-entero reflex한다.
+D. Intrinsic primary afferent neuron은 위장내 내용물 및 기계적 팽창 등을 인지한다.
+E. Sensory neuron 중 DRG neuron은 spinal cord를 지나 medulla로 신호를 보낸다.",Q&A.xlsx:Sheet1,7; 7; 7; 7
+MC04,객관식,소화기,다음 중 소화관의 neural regulation과 연관 없는 설명은?,"A. Interstitial cell of Cajal은 slow wave를 생성하는 신경세포다.
+B. 소화관 intrinsic nervous system으로 enteric nervous system이 존재한다.
+C. 소화관 extrinsic nervous system으로 교감/부교감 신경이 존재한다.
+D. 교감/부교감 신경은 enteric nervous system을 조절할 수 있다.
+E. Enteric nervous system은 교감/부교감신경과 독립적으로 작용이 가능하다.",Q&A.xlsx:Sheet1,2; 2; 2; 2
+MC05,객관식,소화기,다음 중 enterocyte에서 탄수화물 흡수 과정과 연관 없는 설명은?,"A. Leaky sodium channel로 인해 sodium의 농도 경사가 생성된다.
+B. 이로 인해 sodium과 glucose 또는 galactose가 내강에서 enterocyte로 SGLT를 통해 이동하는 것은 secondary active transport이다.
+C. Enterocyte에서 glucose, galactose, fructose는 GLUT을 통해 체내로 흡수된다.
+D. Fructose는 내강에서 enterocyte로 GLUT을 통해 이동한다.
+E. Maltose는 glucose x 2로 분해된다.",Q&A.xlsx:Sheet1,24; 24; 24; 24
+MC06,객관식,순환기,"교통사고 후 의식이 혼미한 24세 남성이 응급실에 실려왔다. 환자는 청색증과 경정맥 확장, 빠른 호흡수를 보이며, 혈압은 80/50 mmHg로 측정되었다. 청진 시 편측의 호흡음이 감소되어 있었고, 타진 시 과공명이 들렸다. 중심정맥압은 상승해 있었고, 심박수는 135회/분이었다. 이 환자의 혈역학적 상태를 가장 잘 설명하는 기전은?","A. Increased venous return due to volume overload
+B. Obstruction of cardiac filling due to elevated intrathoracic pressure
+C. Excessive vagal tone causing bradycardia and hypotension
+D. Decreased systemic vascular resistance due to spinal shock
+E. Increased myocardial contractility due to sympathetic surgery",Q&A.xlsx:Sheet1,58; 58; 58; 58
+MC07,객관식,순환기,cAMP-dependent phosphodiesterase inhibitor의 약리적 효과로 가장 옳은 것을 고르시오.,"A. Systemic vasoconstriction
+B. Decreased contractility of heart
+C. Decreased ventricular preload
+D. Decreased organ perfusion
+E. Decreased ejection fraction",Q&A.xlsx:Sheet1,58; 58; 58; 58
+MC08,객관식,순환기,"68세 남성이 응급실에 내원하였다. 최근 디곡신(digoxin)을 복용 중이며, 오늘 아침부터 심계항진과 어지럼증을 느꼈다. 심전도상 다발성 이소성 심실조기수축(premature ventricular contractions, PVCs)과 간헐적인 심실빈맥(VT) 소견이 관찰되었다. 전해질 검사에서 저칼륨혈증(hypokalemia)이 동반되어 있었다. 이 환자의 부정맥 발생 기전으로 가장 가능성이 높은 것은?","A. AV node 내 이중 회로에 의한 reentry
+B. 심근 허혈에 따른 abnormal automaticity
+C. 지연된 후탈분극(delayed afterdepolarization, DAD)에 의한 triggered activity
+D. T파 중의 조기후탈분극(early afterdepolarization, EAD)에 의한 reentry
+E. SA node 억제로 인한 junctional escape rhythm",Q&A.xlsx:Sheet1,58; 58; 58; 58
+MC09,객관식,순환기,Delayed rectifier potassium channels (IKr)를 선택적으로 차단하는 항부정맥제는 근육세포 활동전위의 어느 단계를 연장하는가?,"A. 0
+B. 1
+C. 2
+D. 3
+E. 4",Q&A.xlsx:Sheet1,58; 58; 58; 58
+MC10,객관식,순환기,한 환자가 항부정맥제를 복용한 후 ECG에서 QRS 폭이 증가된 것이 확인되었다. 이 소견과 가장 관련된 약물의 작용 부위는?,"A. Phase 0 Na⁺ channel blockade
+B. Phase 1 transient outward K⁺ channel blockade
+C. Phase 2 Ca²⁺ channel opening 증가
+D. Phase 3 K⁺ channel opening 증가
+E. Funny current (If) 억제",Q&A.xlsx:Sheet1,58; 58; 58; 58
+MC11,객관식,호흡기,다음 중 airway resistance의 대부분이 상기도·근위부에서 발생하는 이유를 가장 잘 설명하는 것을 고르시오.,"A. Proximal airway는 turbulent flow가 거의 없다.
+B. Proximal airway는 폐포가 없어 가스 교환이 이루어지지 않는다.
+C. Distal airway는 smooth muscle이 거의 없어 저항이 높지 않다.
+D. Distal airway는 병렬 연결이 많아 총 cross-sectional area가 매우 크다.
+E. Distal airway는 점액분비 세포가 많아 흐름을 방해한다.",Q&A.xlsx:Sheet1,1; 1; 1; 1
+MC12,객관식,호흡기,"중환자실에서 폐렴으로 인한 심한 저산소혈증을 보이는 60세 남자가 기계환기를 받고 있다. 현재 설정은 FiO₂ = 1.0이며, 다음 검사가 시행되었다. ▣ 동맥혈가스(arterial blood gas, ABG) pH: 7.40 PaCO₂: 40 mmHg PaO₂: 70 mmHg SaO₂: 90% ▣ 중심정맥혈(mixed venous blood) PvO₂: 40 mmHg SvO₂: 75% ▣ Hemoglobin: 15 g/dL 폐포에서 산소 포화는 완전히 이루어졌다고 가정할 때 해당 값을 기반으로 shunt 분율(%)을 계산하시오. (대기압 760mmHg, 수증기압 47mmHg)","A. 35
+B. 45
+C. 55
+D. 65
+E. 75",Q&A.xlsx:Sheet1,1; 1; 1; 1
+MC13,객관식,호흡기,다음 중 만성 폐쇄성 폐질환 환자에서 air trapping이 심할 때 body plethysmograph로 측정한 값과 helium dilution으로 측정한 값의 차이가 가장 크게 벌어질 수 있는 폐 용적을 고르시오.,"A. Inspiratory reserve volume
+B. Expiratory reserve volume
+C. Total lung capacity
+D. Vital capacity
+E. Inspiratory capacity",Q&A.xlsx:Sheet1,1; 1; 1; 1
+MC14,객관식,호흡기,70세 COPD 환자가 호흡곤란으로 내원했다. 폐기종이 심하여 forced expiration 시 심한 airflow limitation이 발생한다. 검사에서 강제호기 동안 다음과 같은 압력 값이 기록되었다: Alveolar pressure: +20 cm H₂O Intrapleural pressure: +25 cm H₂O Airway pressure at mid-airway segment: +15 cm H₂O Atmospheric pressure: 0 cm H₂O 이 환자의 호기 과정에서 관찰될 생리 현상으로 가장 적절한 설명은?,"A. 호기 노력을 더 증가시키면 alveolar–mouth pressure gradient가 더 커져 호기 기류가 증가한다.
+B. 호기 시 airway transmural pressure가 여전히 양성이다.
+C. 폐포압이 기도압보다 높게 유지되기 때문에 flow limitation은 형성되지 않는다.
+D. Airway transmural pressure가 음성이 되며 이는 effort-dependent flow limitation을 초래한다.
+E. pursed-lip breathing을 하면 mouth pressure를 올라가 collapse 위험이 감소한다.",Q&A.xlsx:Sheet1,1; 1; 1; 1
+MC15,객관식,호흡기,"35세 남성이 차량 안에서 의식을 잃은 상태로 발견되어 응급실로 이송되었다. 도착 시 활력징후는 BP 128/70 mmHg, HR 112/min, RR 18/min, SpO₂ 99%(산소 10 L/min 마스크 공급 중)이다. 의식은 혼미하고 두통과 어지럼증을 호소하며 피부는 정상 색조이다. 동맥혈가스검사 결과는 다음과 같다. pH: 7.38 PaCO₂: 40 mmHg PaO₂: 290 mmHg (FiO₂ 0.5) HCO₃⁻: 24 mmol/L 산소포화도(SpO₂, pulse oxymetry): 99% 이 환자의 상태에 대한 설명으로 가장 적절한 것은?","A. Pulse oximetry는 카복시헤모글로빈(COHb)을 정확히 측정하므로 SpO₂ 99%는 정상 산소 운반을 의미한다.
+B. PaO₂는 정상 또는 증가할 수 있으며 실제 조직 산소 전달은 심각하게 저하될 수 있다.
+C. 산소해리곡선은 우편위(right shift)되어 조직 산소 공급이 저하된다.
+D. 치료는 저유량 산소 공급으로 충분하다.
+E. CO는 헤모글로빈과 결합하지 않으며 주로 미토콘드리아에서 산소 전달을 억제한다.",Q&A.xlsx:Sheet1,1; 1; 1; 1
+MC16,객관식,내분비,호르몬과 그에 의해 활성이 증가되는 물질이동계의 조합이 잘못된 것은?,"A. Insulin – GLUT4
+B. Aldosterone – H+-ATPase
+C. Thyroxine – Na⁺/I⁻ symporter
+D. T3 – Na+-K+-ATPase
+E. PTH – TRPV5",Q&A.xlsx:Sheet1,36; 36; 36; 36
+MC17,객관식,내분비,"38세 남자가 3개월 동안 지속되는 심한 갈증과 빈뇨를 주소로 내원하였다. 그는 하루에 수 리터의 물을 마시지만, 여전히 갈증을 느끼고 입안은 항상 말라 있다고 한다. 밤에도 화장실에 자주 가야 해서 잠을 잘 수가 없어 낮에는 극도로 피곤한 상태라고 한다. 이 환자는 양극성장애(bipolar disorder)로 진단받아 리튬을 현재도 복용하고 있었다. 신체검사 결과 특이한 점은 없고 구강 점막에 경한 탈수 소견을 보였으나, 활력징후(vital signs)는 정상이었다. 검사실 검사 결과 혈장 Na+ 농도가 152 mEq/L, 혈장 삼투질농도가 320 mOsm/kgH2O, 소변 삼투질농도가 75 mOsm/kgH2O (정상치50-1,400) 이었다. 이 환자의 상태에 대해 가장 옳은 설명은?","A. 폐종양에서 항이뇨호르몬의 분비가 증가되어 있다.
+B. 뇌하수체에서 항이뇨호르몬의 분비가 감소되어 있다.
+C. 뇌하수체에서 항이뇨호르몬의 분비가 증가되어 있다.
+D. 신장 세뇨관에서 항이뇨호르몬의 작용이 항진되어 있다.
+E. 신장 세뇨관에서 항이뇨호르몬의 작용이 결핍되어 있다.
+F. 원발성다음증(primary polydipsia)이다.",Q&A.xlsx:Sheet1,45; 45; 45; 45; 45
+MC18,객관식,내분비,"55세 여자가 피곤하고 지난 몇 개월 동안 체중이 갑자기 4.5Kg이나 늘어서 의사를 찾아왔다. 환자는 이전에 매일 수영을 하였으나, 현재는 피곤해서 일주일에 한두번만 한다고 한다. 현재 종합비타민제와 약국에서 구입한 변비약을 복용하고 있었다. 혈압은 140/96 mmHg, 맥박는 55/min이었다. 신체검사 상 눈썹 측면 1/3에 눈썹털이 빠지는 탈모현상과 무릎과 발목 관절의 심부건반사(deep tendon reflex)의 지연 이완이 관찰되었다. 이 환자에서 관찰되는 증상을 평가하기 위하여 다음 단계에 진행할 검사법으로 가장 적절한 것은?","A. 24-hour urinary cortisol excretion test
+B. Dexamethasone suppression test
+C. Fasting plasma glucose test
+D. Oral glucose tolerance test
+E. Serum TSH level",Q&A.xlsx:Sheet1,47; 47; 47; 47
+MC19,객관식,내분비,췌장 베타세포에서 인슐린 분비를 촉진시키는 물질에 속하지 않는 것은?,"A. α2-adrenergic receptor antagonist
+B. β2-adrenergic receptor agonist
+C. M3-acetylcholine receptor agonist
+D. D2 dopamine receptor agonist
+E. GIP-1 receptor agonist",Q&A.xlsx:Sheet1,55; 55; 55; 55
+MC20,객관식,내분비,"29세 남자가 지난 6주간 진행성 두통, 피로 및 시야결손을 호소하며 내원하였다. 이 환자는 1년전 마른 기침과 고칼슘혈증을 유발하는 사코이드증(sarcoidosis, 육아종)으로 진단받고 경구 글루코코르티코이드를 6개월 복용하였고 증상이 호전되어 약물 복용을 중단하였다고 한다. 신체검사 상 양쪽 바깥쪽 시야가 결손되는 양관자쪽반맹(bitemporal hemianopsia)이 관찰되었다. 검사실 소견은 경미한 고칼슘혈증 이외에는 혈당, 전해질, CBC 등 대부분의 검사에서 정상범위에 해당하였다. 뇌 MRI(자기공명영상) 검사 결과 사상하부와 뇌하수체줄기(stalk) 부위에 큰 연부조직 종괴가 있는 것이 발견되었다. 이 환자에서 증가되어 있을 것으로 예측되는 뇌하수체 호르몬은?","A. ACTH
+B. Growth hormone
+C. Prolactin
+D. Thyrotropin
+E. Vasopressin
+F. Oxytocin",Q&A.xlsx:Sheet1,48; 48; 48; 48; 48
+MC21,객관식,신장,정상적인 신체는 나트륨 배설을 방해하지 않고 많은 양의 칼륨을 배설할 수 있다. 그 이유는?,"A. 나트륨과 칼륨을 조절하는 기전은 서로 독립적이기 때문이다.
+B. 높은 칼륨 수치는 알도스테론의 분비를 억제하기 때문이다.
+C. 안지오텐신Ⅱ 수치가 칼륨 배설에 영향을 미칠 만큼 높지 않기 때문이다.
+D. 레닌-안지오텐신 시스템의 어떤 요소도 높은 칼륨 수치의 영향을 받지 않기 때문이다.
+E. 고칼륨혈증은 Na-Cl symporter와 ENaC을 억제하고 ROMK와 BK를 활성화시키기 때문이다.",Q&A.xlsx:Sheet1,21; 21; 21; 21
+MC22,객관식,신장,"신장질환이 의심되는 환자에게 para-aminohippuric acid (PAH)를 이용하여 콩팥혈류량(renal blood flow)을 측정하였더니 1100 mL/min이었다. PAH 주입 후 평형 도달 상태에서 측정된 신동맥 PAH 농도는 0.12 mg/mL, 신정맥 PAH 농도는 0.036 mg/mL, hematocrit은 0.45였다. 이 환자의 PAH clearance는 얼마인가?","A. 347 mL/min
+B. 424 mL/min
+C. 495 mL/min
+D. 605 mL/min
+E. 650 mL/min",Q&A.xlsx:Sheet1,26; 26; 26; 26
+MC23,객관식,신장,Cystatin C의 혈장농도를 이용하여 사구체여과율을 추정할 수 있게 하는 주요 특성은 무엇인가?,"A. 신장에서 자유롭게 여과되고 완전히 분해된다.
+B. 여과된 양은 모두 소변으로 배설된다.
+C. 분비되거나 재흡수되지 않는다.
+D. 신장에서 creatinine과 동일한 방식으로 처리된다.
+E. 모든 유핵세포에서 일정한 속도로 만들어져 유리된다.",Q&A.xlsx:Sheet1,22; 22; 22; 22
+MC24,객관식,신장,"탈수증세를 보이는 체중 60kg의 남자에게 5% dextrose가 들어있는 용액 2L를 정맥 주사 하였다. 주입 전 이 환자의 혈장 삼투질농도는 300 mOsm/L였고, 수액 주입 동안 수분과 용질의 배설은 없었다고 가정하면, 포도당 대사 후 삼투 평형에 도달하였을 때 이 사람의 세포외액량은 얼마나 늘어날까?(dextrose의 분자량은 180이다).","A. 0.55L
+B. 0.67L
+C. 1L
+D. 1.40L
+E. 2L",Q&A.xlsx:Sheet1,35; 35; 35; 35
+MC25,객관식,신장,콩팥을 통해 일어나는 산배설 기전에 대해 잘못 설명한 것은?,"A. 여과된 인산염을 신장이 적정산으로 처리하면 새로운 염기가 혈액으로 보충된다.
+B. Glutamine에서 NH3가 생성되면서 새로운 염기가 혈액으로 보충된다.
+C. NH4+는 근위세관에서 생성되어 관강으로 분비된다.
+D. NH4+는 굵은헨레고리에서 NKCC를 통해 재흡수된다.
+E. 집합관 세관액이 산성일수록 NH4+의 농도구배가 증가하여 NH4+는 관강으로 분비된다.",Q&A.xlsx:Sheet1,31; 31; 31; 31

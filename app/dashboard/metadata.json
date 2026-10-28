@@ -1,0 +1,6 @@
+
+{
+  "name": "Physiology Model Comparison Dashboard",
+  "description": "A specialized research tool for comparing physiological cardiovascular responses across different AI models, featuring Excel export capabilities and specialized RAG-simulated physiology experts.",
+  "requestFramePermissions": []
+}

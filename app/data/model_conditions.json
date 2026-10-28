@@ -1,0 +1,39 @@
+{
+  "experiment_name": "D-SPARK physiology multi-LLM comparison",
+  "question_master": "data/questions_master.csv",
+  "prompt_source": "data/prompt_extracted.txt",
+  "default_generation_settings": {
+    "temperature": 0.2,
+    "max_output_tokens": 4096,
+    "run_number": 1,
+    "parallel_models": true
+  },
+  "models": [
+    {
+      "provider": "openai",
+      "display_name": "GPT-4o",
+      "api_model": "gpt-4o",
+      "env_key": "OPENAI_API_KEY",
+      "status": "confirmed_from_official_docs"
+    },
+    {
+      "provider": "google",
+      "display_name": "Gemini 3 Pro",
+      "api_model": "gemini-3-pro-preview",
+      "env_key": "GEMINI_API_KEY",
+      "status": "confirmed_from_official_docs",
+      "note": "Original mail says Gemini 3.1 Pro, but official Gemini API docs list Gemini 3 Pro Preview as gemini-3-pro-preview."
+    },
+    {
+      "provider": "anthropic",
+      "display_name": "Claude Sonnet 4.5",
+      "api_model": "claude-sonnet-4-5-20250929",
+      "env_key": "ANTHROPIC_API_KEY",
+      "status": "confirmed_from_official_docs"
+    }
+  ],
+  "local_models": {
+    "include_in_primary_platform": false,
+    "note": "Local models were suggested as optional and are excluded from the first 35-question primary experiment."
+  }
+}

@@ -1,0 +1,22 @@
+[서술형 질문 - 한글버전]
+1. 샘에서 침 분비 속도가 증가할 때 타액 내 중탄산염(HCO₃⁻) 농도는 증가하는 반면 칼륨(K⁺) 농도는 감소하는 것으로 알려져 있습니다. 동일한 관세포(ductal cell)에서 재흡수 및 분비가 일어나는 이온임에도 불구하고 왜 중탄산염 농도는 감소하지 않고 오히려 증가하는 것일까요?
+2. 담즙산(bile salts)이 지방 소화 및 흡수 과정에서 수행하는 역할을 단계별로 설명해 주세요.
+3. 국소 재진입(local reentry)과 광범위 재진입(global reentry)이 심장의 전기적 활성과 부정맥 발생 위험에 미치는 영향이 서로 다른 이유는 무엇인가요?
+4. 심근경색 이후 병적 Q파(pathologic Q wave)가 심전도에서 지속적으로 관찰되는 이유는 무엇인가요?
+5. 무기폐(atelectasis)와 폐기종(emphysema)의 병태생리학적 차이는 무엇인가요?
+6. 폐와 흉벽의 이완 압력–용적 곡선(Relaxation pressure–volume curve of the lung and chest wall)의 의미와 해석을 쉽게 설명해 주세요.
+7. 말단비대증(acromegaly)과 같이 성장호르몬 분비가 병적으로 증가한 상태에서 도파민(dopamine)이 성장호르몬 분비를 억제할 수 있는 이유는 무엇인가요?
+8. 혈청 알부민(serum albumin) 농도가 증가할 때 총 칼슘(total calcium) 농도가 감소하는 것처럼 보이는 이유는 무엇인가요?
+9. 신장에서 수분과 나트륨 항상성(water and sodium homeostasis)을 조절하는 주요 조절 인자(regulatory factors)가 각각 어떤 생리적 자극에 의해 활성화 또는 분비되며 신세뇨관에서 어떤 작용을 하는지 정리해 주세요. 또한 하나의 조절 인자가 여러 자극에 의해 활성화되거나 여러 생리적 효과를 나타내는 경우 그중 주요 작용(primary effect)과 부수적 작용(secondary effects)을 구분하여 설명해 주세요.
+10. 중추성 요붕증(central diabetes insipidus)과 신성 요붕증(nephrogenic diabetes insipidus)의 병태생리학적 차이는 무엇인가요?
+[서술형 질문 - 영문버전]
+1. When the rate of salivary secretion increases, the concentration of bicarbonate (HCO₃⁻) in saliva increases, whereas the concentration of potassium (K⁺) decreases. Given that both ions undergo modification in the same ductal cells, why does the bicarbonate concentration increase rather than decrease?
+2. Describe, step by step, the role of bile salts in the digestion and absorption of dietary lipids.
+3. Why do local reentry and global reentry differ in their effects on cardiac electrical activity and in the risk of arrhythmia?
+4. Why do pathologic Q waves persist on the electrocardiogram after a myocardial infarction?
+5. What are the pathophysiological differences between atelectasis and emphysema?
+6. Explain the physiological meaning and interpretation of the relaxation pressure–volume curve of the lung and chest wall.
+7. Why can dopamine suppress growth hormone (GH) secretion in conditions characterized by pathological GH excess, such as acromegaly?
+8. Why does an increase in serum albumin concentration make the total serum calcium concentration appear decreased?
+9. Summarize the major regulators involved in renal water and sodium homeostasis, including the physiological stimuli that activate or trigger their release and their effects on renal tubular function. When a regulator is activated by multiple stimuli or exerts multiple physiological effects, distinguish its primary effect from secondary effects.
+10. What are the pathophysiological differences between central diabetes insipidus and nephrogenic diabetes insipidus?
