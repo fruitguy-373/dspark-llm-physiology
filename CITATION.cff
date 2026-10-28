@@ -9,7 +9,7 @@ authors:
     given-names: "Chaeyoung"
 version: "1.0.0"
 date-released: "[YYYY-MM-DD]"
-repository-code: "https://github.com/[my GitHub username]/dspark-llm-physiology"
+repository-code: "https://github.com/fruitguy-373/dspark-llm-physiology"
 preferred-citation:
   type: article
   title: "[Article title]"
