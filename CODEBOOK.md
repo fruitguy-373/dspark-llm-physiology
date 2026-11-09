@@ -3,6 +3,7 @@
 Column definitions for the files in `data/`. Item IDs: `MC01`–`MC25` (multiple-choice), `SA01`–`SA10` (open-ended).
 Divisions (`part`): Gastroenterology, Cardiology, Pulmonology, Nephrology, Endocrinology.
 Item types (`qtype`): `multiple-choice`, `open-ended`. Items and responses were in Korean; all values in these files are in English.
+Models (`model`): `Claude Sonnet 4.5`, `GPT-4o`, `Gemini 3.1 Pro`. Gemini was called as `gemini-3-pro-preview`, which pointed to `gemini-3.1-pro-preview` during data collection; the answer-generation app (`app/`) labels it "Gemini 3 Pro".
 
 ## Rating rubric (12 criteria, each scored 1–5)
 

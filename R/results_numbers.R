@@ -123,8 +123,8 @@ for (pr in pairs_m) {
 # 1-4. Effect size d_z: scores the same rater gave to two models on the same item, paired
 wide_rq <- reshape(human[, c("evaluator", "qid", "model", "mean_score")],
                    idvar = c("evaluator", "qid"), timevar = "model", direction = "wide")
-dz_pairs <- list(c("Gemini 3 Pro", "GPT-4o"), c("Claude Sonnet 4.5", "GPT-4o"),
-                 c("Gemini 3 Pro", "Claude Sonnet 4.5"))
+dz_pairs <- list(c("Gemini 3.1 Pro", "GPT-4o"), c("Claude Sonnet 4.5", "GPT-4o"),
+                 c("Gemini 3.1 Pro", "Claude Sonnet 4.5"))
 for (pr in dz_pairs) {
   d <- wide_rq[[paste0("mean_score.", pr[1])]] - wide_rq[[paste0("mean_score.", pr[2])]]
   dz <- mean(d, na.rm = TRUE) / sd(d, na.rm = TRUE)

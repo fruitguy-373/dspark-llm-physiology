@@ -13,14 +13,14 @@ library(ggplot2)
 
 # ---- Model order and colors -------------------------------------------------
 # Order: left-to-right order on the x axis
-MODEL_ORDER <- c("Claude Sonnet 4.5", "GPT-4o", "Gemini 3 Pro")
+MODEL_ORDER <- c("Claude Sonnet 4.5", "GPT-4o", "Gemini 3.1 Pro")
 
 # Colors are matched to model names (a color follows its model if the order changes)
 # Okabe-Ito palette (colorblind-safe). All data colors are taken from this palette
 MODEL_COLORS <- c(
   "Claude Sonnet 4.5" = "#D55E00",  # vermillion
   "GPT-4o"            = "#0072B2",  # blue
-  "Gemini 3 Pro"      = "#009E73"   # bluish green
+  "Gemini 3.1 Pro"      = "#009E73"   # bluish green
 )
 
 

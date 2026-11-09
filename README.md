@@ -2,7 +2,7 @@
 
 Analysis code and data for the manuscript *[title to be added]*.
 
-Three LLMs (Gemini 3 Pro, Claude Sonnet 4.5, GPT-4o) answered 35 physiology items (25 multiple-choice, 10 open-ended) in Korean.
+Three LLMs (Gemini 3.1 Pro, Claude Sonnet 4.5, GPT-4o) answered 35 physiology items (25 multiple-choice, 10 open-ended) in Korean.
 Responses were rated by 3 faculty members, 10 medical students, and an LLM judge (GPT-5.5 Thinking) using a 12-criterion rubric (6 domains, 5-point scale).
 Each item was answered 10 times per model; the first run was rated, and all 10 runs were used to assess multiple-choice accuracy and response consistency.
 
@@ -14,9 +14,11 @@ Each item was answered 10 times per model; the first run was rated, and all 10 r
 
 1. **Responses.** A local web application (`app/`; implemented by Chaeyoung Yi) sent each of the 35 items to the three models through their official APIs
    (same system prompt, temperature 0.2, maximum 4,096 tokens) and exported the results.
-     All 35 items were run 10 times per model (`Run All 35 Questions` run 10 times; 1,050 responses).
+   All 35 items were run 10 times per model (`Run All 35 Questions` run 10 times; 1,050 responses).
    The first run (105 responses = 35 items × 3 models) was used for rating, and all 10 runs were used
    for multiple-choice accuracy and response consistency.
+   Gemini was called with the model ID `gemini-3-pro-preview`, which Google has pointed to `gemini-3.1-pro-preview` since 9 March 2026,
+   so the Gemini responses (generated 8–14 May 2026) came from Gemini 3.1 Pro. The app and its exports label this model "Gemini 3 Pro".
 2. **Ratings.** Faculty, students, and the LLM judge rated the 105 responses with model names masked (Model A/B/C).
    The LLM judge ratings are in `llm_judge_tidy.csv`; the individual human ratings are not included.
 3. **Multiple-choice grading.** The answer key (Supplementary Table 1) was confirmed by the research team against physiology textbooks.

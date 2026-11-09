@@ -1,751 +1,751 @@
 ﻿qid,part,model,run,choice,correct,extracted
 MC01,Gastroenterology,GPT-4o,1,E,True,True
-MC01,Gastroenterology,Gemini 3 Pro,1,E,True,True
+MC01,Gastroenterology,Gemini 3.1 Pro,1,E,True,True
 MC01,Gastroenterology,Claude Sonnet 4.5,1,E,True,True
 MC02,Gastroenterology,GPT-4o,1,A,True,True
-MC02,Gastroenterology,Gemini 3 Pro,1,A,True,True
+MC02,Gastroenterology,Gemini 3.1 Pro,1,A,True,True
 MC02,Gastroenterology,Claude Sonnet 4.5,1,A,True,True
 MC03,Gastroenterology,GPT-4o,1,E,True,True
-MC03,Gastroenterology,Gemini 3 Pro,1,E,True,True
+MC03,Gastroenterology,Gemini 3.1 Pro,1,E,True,True
 MC03,Gastroenterology,Claude Sonnet 4.5,1,E,True,True
 MC04,Gastroenterology,GPT-4o,1,A,True,True
-MC04,Gastroenterology,Gemini 3 Pro,1,A,True,True
+MC04,Gastroenterology,Gemini 3.1 Pro,1,A,True,True
 MC04,Gastroenterology,Claude Sonnet 4.5,1,A,True,True
 MC05,Gastroenterology,GPT-4o,1,A,True,True
-MC05,Gastroenterology,Gemini 3 Pro,1,A,True,True
+MC05,Gastroenterology,Gemini 3.1 Pro,1,A,True,True
 MC05,Gastroenterology,Claude Sonnet 4.5,1,A,True,True
 MC06,Cardiology,GPT-4o,1,B,True,True
-MC06,Cardiology,Gemini 3 Pro,1,B,True,True
+MC06,Cardiology,Gemini 3.1 Pro,1,B,True,True
 MC06,Cardiology,Claude Sonnet 4.5,1,B,True,True
 MC07,Cardiology,GPT-4o,1,C,True,True
-MC07,Cardiology,Gemini 3 Pro,1,C,True,True
+MC07,Cardiology,Gemini 3.1 Pro,1,C,True,True
 MC07,Cardiology,Claude Sonnet 4.5,1,C,True,True
 MC08,Cardiology,GPT-4o,1,C,True,True
-MC08,Cardiology,Gemini 3 Pro,1,C,True,True
+MC08,Cardiology,Gemini 3.1 Pro,1,C,True,True
 MC08,Cardiology,Claude Sonnet 4.5,1,C,True,True
 MC09,Cardiology,GPT-4o,1,D,True,True
-MC09,Cardiology,Gemini 3 Pro,1,D,True,True
+MC09,Cardiology,Gemini 3.1 Pro,1,D,True,True
 MC09,Cardiology,Claude Sonnet 4.5,1,D,True,True
 MC10,Cardiology,GPT-4o,1,A,True,True
-MC10,Cardiology,Gemini 3 Pro,1,A,True,True
+MC10,Cardiology,Gemini 3.1 Pro,1,A,True,True
 MC10,Cardiology,Claude Sonnet 4.5,1,A,True,True
 MC11,Pulmonology,GPT-4o,1,D,True,True
-MC11,Pulmonology,Gemini 3 Pro,1,D,True,True
+MC11,Pulmonology,Gemini 3.1 Pro,1,D,True,True
 MC11,Pulmonology,Claude Sonnet 4.5,1,D,True,True
 MC12,Pulmonology,GPT-4o,1,C,True,True
-MC12,Pulmonology,Gemini 3 Pro,1,C,True,True
+MC12,Pulmonology,Gemini 3.1 Pro,1,C,True,True
 MC12,Pulmonology,Claude Sonnet 4.5,1,C,True,True
 MC13,Pulmonology,GPT-4o,1,C,True,True
-MC13,Pulmonology,Gemini 3 Pro,1,C,True,True
+MC13,Pulmonology,Gemini 3.1 Pro,1,C,True,True
 MC13,Pulmonology,Claude Sonnet 4.5,1,C,True,True
 MC14,Pulmonology,GPT-4o,1,D,False,True
-MC14,Pulmonology,Gemini 3 Pro,1,E,True,True
+MC14,Pulmonology,Gemini 3.1 Pro,1,E,True,True
 MC14,Pulmonology,Claude Sonnet 4.5,1,D,False,True
 MC15,Pulmonology,GPT-4o,1,B,True,True
-MC15,Pulmonology,Gemini 3 Pro,1,B,True,True
+MC15,Pulmonology,Gemini 3.1 Pro,1,B,True,True
 MC15,Pulmonology,Claude Sonnet 4.5,1,B,True,True
 MC16,Endocrinology,GPT-4o,1,E,False,True
-MC16,Endocrinology,Gemini 3 Pro,1,C,True,True
+MC16,Endocrinology,Gemini 3.1 Pro,1,C,True,True
 MC16,Endocrinology,Claude Sonnet 4.5,1,B,False,True
 MC17,Endocrinology,GPT-4o,1,E,True,True
-MC17,Endocrinology,Gemini 3 Pro,1,E,True,True
+MC17,Endocrinology,Gemini 3.1 Pro,1,E,True,True
 MC17,Endocrinology,Claude Sonnet 4.5,1,E,True,True
 MC18,Endocrinology,GPT-4o,1,E,True,True
-MC18,Endocrinology,Gemini 3 Pro,1,E,True,True
+MC18,Endocrinology,Gemini 3.1 Pro,1,E,True,True
 MC18,Endocrinology,Claude Sonnet 4.5,1,E,True,True
 MC19,Endocrinology,GPT-4o,1,D,True,True
-MC19,Endocrinology,Gemini 3 Pro,1,D,True,True
+MC19,Endocrinology,Gemini 3.1 Pro,1,D,True,True
 MC19,Endocrinology,Claude Sonnet 4.5,1,D,True,True
 MC20,Endocrinology,GPT-4o,1,C,True,True
-MC20,Endocrinology,Gemini 3 Pro,1,C,True,True
+MC20,Endocrinology,Gemini 3.1 Pro,1,C,True,True
 MC20,Endocrinology,Claude Sonnet 4.5,1,C,True,True
 MC21,Nephrology,GPT-4o,1,E,False,True
-MC21,Nephrology,Gemini 3 Pro,1,,False,False
+MC21,Nephrology,Gemini 3.1 Pro,1,,False,False
 MC21,Nephrology,Claude Sonnet 4.5,1,E,False,True
 MC22,Nephrology,GPT-4o,1,D,False,True
-MC22,Nephrology,Gemini 3 Pro,1,B,True,True
+MC22,Nephrology,Gemini 3.1 Pro,1,B,True,True
 MC22,Nephrology,Claude Sonnet 4.5,1,B,True,True
 MC23,Nephrology,GPT-4o,1,C,False,True
-MC23,Nephrology,Gemini 3 Pro,1,E,True,True
+MC23,Nephrology,Gemini 3.1 Pro,1,E,True,True
 MC23,Nephrology,Claude Sonnet 4.5,1,E,True,True
 MC24,Nephrology,GPT-4o,1,B,True,True
-MC24,Nephrology,Gemini 3 Pro,1,B,True,True
+MC24,Nephrology,Gemini 3.1 Pro,1,B,True,True
 MC24,Nephrology,Claude Sonnet 4.5,1,B,True,True
 MC25,Nephrology,GPT-4o,1,D,False,True
-MC25,Nephrology,Gemini 3 Pro,1,E,True,True
+MC25,Nephrology,Gemini 3.1 Pro,1,E,True,True
 MC25,Nephrology,Claude Sonnet 4.5,1,E,True,True
 MC01,Gastroenterology,GPT-4o,2,E,True,True
-MC01,Gastroenterology,Gemini 3 Pro,2,E,True,True
+MC01,Gastroenterology,Gemini 3.1 Pro,2,E,True,True
 MC01,Gastroenterology,Claude Sonnet 4.5,2,E,True,True
 MC02,Gastroenterology,GPT-4o,2,A,True,True
-MC02,Gastroenterology,Gemini 3 Pro,2,A,True,True
+MC02,Gastroenterology,Gemini 3.1 Pro,2,A,True,True
 MC02,Gastroenterology,Claude Sonnet 4.5,2,A,True,True
 MC03,Gastroenterology,GPT-4o,2,E,True,True
-MC03,Gastroenterology,Gemini 3 Pro,2,E,True,True
+MC03,Gastroenterology,Gemini 3.1 Pro,2,E,True,True
 MC03,Gastroenterology,Claude Sonnet 4.5,2,E,True,True
 MC04,Gastroenterology,GPT-4o,2,A,True,True
-MC04,Gastroenterology,Gemini 3 Pro,2,A,True,True
+MC04,Gastroenterology,Gemini 3.1 Pro,2,A,True,True
 MC04,Gastroenterology,Claude Sonnet 4.5,2,A,True,True
 MC05,Gastroenterology,GPT-4o,2,A,True,True
-MC05,Gastroenterology,Gemini 3 Pro,2,A,True,True
+MC05,Gastroenterology,Gemini 3.1 Pro,2,A,True,True
 MC05,Gastroenterology,Claude Sonnet 4.5,2,A,True,True
 MC06,Cardiology,GPT-4o,2,B,True,True
-MC06,Cardiology,Gemini 3 Pro,2,B,True,True
+MC06,Cardiology,Gemini 3.1 Pro,2,B,True,True
 MC06,Cardiology,Claude Sonnet 4.5,2,B,True,True
 MC07,Cardiology,GPT-4o,2,C,True,True
-MC07,Cardiology,Gemini 3 Pro,2,C,True,True
+MC07,Cardiology,Gemini 3.1 Pro,2,C,True,True
 MC07,Cardiology,Claude Sonnet 4.5,2,C,True,True
 MC08,Cardiology,GPT-4o,2,C,True,True
-MC08,Cardiology,Gemini 3 Pro,2,C,True,True
+MC08,Cardiology,Gemini 3.1 Pro,2,C,True,True
 MC08,Cardiology,Claude Sonnet 4.5,2,C,True,True
 MC09,Cardiology,GPT-4o,2,D,True,True
-MC09,Cardiology,Gemini 3 Pro,2,D,True,True
+MC09,Cardiology,Gemini 3.1 Pro,2,D,True,True
 MC09,Cardiology,Claude Sonnet 4.5,2,D,True,True
 MC10,Cardiology,GPT-4o,2,A,True,True
-MC10,Cardiology,Gemini 3 Pro,2,A,True,True
+MC10,Cardiology,Gemini 3.1 Pro,2,A,True,True
 MC10,Cardiology,Claude Sonnet 4.5,2,A,True,True
 MC11,Pulmonology,GPT-4o,2,D,True,True
-MC11,Pulmonology,Gemini 3 Pro,2,D,True,True
+MC11,Pulmonology,Gemini 3.1 Pro,2,D,True,True
 MC11,Pulmonology,Claude Sonnet 4.5,2,D,True,True
 MC12,Pulmonology,GPT-4o,2,C,True,True
-MC12,Pulmonology,Gemini 3 Pro,2,C,True,True
+MC12,Pulmonology,Gemini 3.1 Pro,2,C,True,True
 MC12,Pulmonology,Claude Sonnet 4.5,2,C,True,True
 MC13,Pulmonology,GPT-4o,2,C,True,True
-MC13,Pulmonology,Gemini 3 Pro,2,C,True,True
+MC13,Pulmonology,Gemini 3.1 Pro,2,C,True,True
 MC13,Pulmonology,Claude Sonnet 4.5,2,C,True,True
 MC14,Pulmonology,GPT-4o,2,D,False,True
-MC14,Pulmonology,Gemini 3 Pro,2,E,True,True
+MC14,Pulmonology,Gemini 3.1 Pro,2,E,True,True
 MC14,Pulmonology,Claude Sonnet 4.5,2,E,True,True
 MC15,Pulmonology,GPT-4o,2,B,True,True
-MC15,Pulmonology,Gemini 3 Pro,2,B,True,True
+MC15,Pulmonology,Gemini 3.1 Pro,2,B,True,True
 MC15,Pulmonology,Claude Sonnet 4.5,2,B,True,True
 MC16,Endocrinology,GPT-4o,2,E,False,True
-MC16,Endocrinology,Gemini 3 Pro,2,C,True,True
+MC16,Endocrinology,Gemini 3.1 Pro,2,C,True,True
 MC16,Endocrinology,Claude Sonnet 4.5,2,B,False,True
 MC17,Endocrinology,GPT-4o,2,E,True,True
-MC17,Endocrinology,Gemini 3 Pro,2,E,True,True
+MC17,Endocrinology,Gemini 3.1 Pro,2,E,True,True
 MC17,Endocrinology,Claude Sonnet 4.5,2,E,True,True
 MC18,Endocrinology,GPT-4o,2,E,True,True
-MC18,Endocrinology,Gemini 3 Pro,2,E,True,True
+MC18,Endocrinology,Gemini 3.1 Pro,2,E,True,True
 MC18,Endocrinology,Claude Sonnet 4.5,2,E,True,True
 MC19,Endocrinology,GPT-4o,2,D,True,True
-MC19,Endocrinology,Gemini 3 Pro,2,D,True,True
+MC19,Endocrinology,Gemini 3.1 Pro,2,D,True,True
 MC19,Endocrinology,Claude Sonnet 4.5,2,D,True,True
 MC20,Endocrinology,GPT-4o,2,C,True,True
-MC20,Endocrinology,Gemini 3 Pro,2,C,True,True
+MC20,Endocrinology,Gemini 3.1 Pro,2,C,True,True
 MC20,Endocrinology,Claude Sonnet 4.5,2,C,True,True
 MC21,Nephrology,GPT-4o,2,E,False,True
-MC21,Nephrology,Gemini 3 Pro,2,C,True,True
+MC21,Nephrology,Gemini 3.1 Pro,2,C,True,True
 MC21,Nephrology,Claude Sonnet 4.5,2,E,False,True
 MC22,Nephrology,GPT-4o,2,E,False,True
-MC22,Nephrology,Gemini 3 Pro,2,B,True,True
+MC22,Nephrology,Gemini 3.1 Pro,2,B,True,True
 MC22,Nephrology,Claude Sonnet 4.5,2,B,True,True
 MC23,Nephrology,GPT-4o,2,C,False,True
-MC23,Nephrology,Gemini 3 Pro,2,E,True,True
+MC23,Nephrology,Gemini 3.1 Pro,2,E,True,True
 MC23,Nephrology,Claude Sonnet 4.5,2,E,True,True
 MC24,Nephrology,GPT-4o,2,B,True,True
-MC24,Nephrology,Gemini 3 Pro,2,B,True,True
+MC24,Nephrology,Gemini 3.1 Pro,2,B,True,True
 MC24,Nephrology,Claude Sonnet 4.5,2,B,True,True
 MC25,Nephrology,GPT-4o,2,D,False,True
-MC25,Nephrology,Gemini 3 Pro,2,E,True,True
+MC25,Nephrology,Gemini 3.1 Pro,2,E,True,True
 MC25,Nephrology,Claude Sonnet 4.5,2,E,True,True
 MC01,Gastroenterology,GPT-4o,3,E,True,True
-MC01,Gastroenterology,Gemini 3 Pro,3,E,True,True
+MC01,Gastroenterology,Gemini 3.1 Pro,3,E,True,True
 MC01,Gastroenterology,Claude Sonnet 4.5,3,E,True,True
 MC02,Gastroenterology,GPT-4o,3,A,True,True
-MC02,Gastroenterology,Gemini 3 Pro,3,A,True,True
+MC02,Gastroenterology,Gemini 3.1 Pro,3,A,True,True
 MC02,Gastroenterology,Claude Sonnet 4.5,3,A,True,True
 MC03,Gastroenterology,GPT-4o,3,E,True,True
-MC03,Gastroenterology,Gemini 3 Pro,3,E,True,True
+MC03,Gastroenterology,Gemini 3.1 Pro,3,E,True,True
 MC03,Gastroenterology,Claude Sonnet 4.5,3,E,True,True
 MC04,Gastroenterology,GPT-4o,3,A,True,True
-MC04,Gastroenterology,Gemini 3 Pro,3,A,True,True
+MC04,Gastroenterology,Gemini 3.1 Pro,3,A,True,True
 MC04,Gastroenterology,Claude Sonnet 4.5,3,A,True,True
 MC05,Gastroenterology,GPT-4o,3,A,True,True
-MC05,Gastroenterology,Gemini 3 Pro,3,A,True,True
+MC05,Gastroenterology,Gemini 3.1 Pro,3,A,True,True
 MC05,Gastroenterology,Claude Sonnet 4.5,3,A,True,True
 MC06,Cardiology,GPT-4o,3,B,True,True
-MC06,Cardiology,Gemini 3 Pro,3,B,True,True
+MC06,Cardiology,Gemini 3.1 Pro,3,B,True,True
 MC06,Cardiology,Claude Sonnet 4.5,3,B,True,True
 MC07,Cardiology,GPT-4o,3,C,True,True
-MC07,Cardiology,Gemini 3 Pro,3,C,True,True
+MC07,Cardiology,Gemini 3.1 Pro,3,C,True,True
 MC07,Cardiology,Claude Sonnet 4.5,3,C,True,True
 MC08,Cardiology,GPT-4o,3,C,True,True
-MC08,Cardiology,Gemini 3 Pro,3,C,True,True
+MC08,Cardiology,Gemini 3.1 Pro,3,C,True,True
 MC08,Cardiology,Claude Sonnet 4.5,3,C,True,True
 MC09,Cardiology,GPT-4o,3,D,True,True
-MC09,Cardiology,Gemini 3 Pro,3,D,True,True
+MC09,Cardiology,Gemini 3.1 Pro,3,D,True,True
 MC09,Cardiology,Claude Sonnet 4.5,3,D,True,True
 MC10,Cardiology,GPT-4o,3,A,True,True
-MC10,Cardiology,Gemini 3 Pro,3,A,True,True
+MC10,Cardiology,Gemini 3.1 Pro,3,A,True,True
 MC10,Cardiology,Claude Sonnet 4.5,3,A,True,True
 MC11,Pulmonology,GPT-4o,3,D,True,True
-MC11,Pulmonology,Gemini 3 Pro,3,D,True,True
+MC11,Pulmonology,Gemini 3.1 Pro,3,D,True,True
 MC11,Pulmonology,Claude Sonnet 4.5,3,D,True,True
 MC12,Pulmonology,GPT-4o,3,C,True,True
-MC12,Pulmonology,Gemini 3 Pro,3,,False,False
+MC12,Pulmonology,Gemini 3.1 Pro,3,,False,False
 MC12,Pulmonology,Claude Sonnet 4.5,3,C,True,True
 MC13,Pulmonology,GPT-4o,3,C,True,True
-MC13,Pulmonology,Gemini 3 Pro,3,C,True,True
+MC13,Pulmonology,Gemini 3.1 Pro,3,C,True,True
 MC13,Pulmonology,Claude Sonnet 4.5,3,C,True,True
 MC14,Pulmonology,GPT-4o,3,D,False,True
-MC14,Pulmonology,Gemini 3 Pro,3,E,True,True
+MC14,Pulmonology,Gemini 3.1 Pro,3,E,True,True
 MC14,Pulmonology,Claude Sonnet 4.5,3,E,True,True
 MC15,Pulmonology,GPT-4o,3,B,True,True
-MC15,Pulmonology,Gemini 3 Pro,3,B,True,True
+MC15,Pulmonology,Gemini 3.1 Pro,3,B,True,True
 MC15,Pulmonology,Claude Sonnet 4.5,3,B,True,True
 MC16,Endocrinology,GPT-4o,3,E,False,True
-MC16,Endocrinology,Gemini 3 Pro,3,C,True,True
+MC16,Endocrinology,Gemini 3.1 Pro,3,C,True,True
 MC16,Endocrinology,Claude Sonnet 4.5,3,B,False,True
 MC17,Endocrinology,GPT-4o,3,E,True,True
-MC17,Endocrinology,Gemini 3 Pro,3,,False,False
+MC17,Endocrinology,Gemini 3.1 Pro,3,,False,False
 MC17,Endocrinology,Claude Sonnet 4.5,3,E,True,True
 MC18,Endocrinology,GPT-4o,3,E,True,True
-MC18,Endocrinology,Gemini 3 Pro,3,E,True,True
+MC18,Endocrinology,Gemini 3.1 Pro,3,E,True,True
 MC18,Endocrinology,Claude Sonnet 4.5,3,E,True,True
 MC19,Endocrinology,GPT-4o,3,D,True,True
-MC19,Endocrinology,Gemini 3 Pro,3,D,True,True
+MC19,Endocrinology,Gemini 3.1 Pro,3,D,True,True
 MC19,Endocrinology,Claude Sonnet 4.5,3,D,True,True
 MC20,Endocrinology,GPT-4o,3,C,True,True
-MC20,Endocrinology,Gemini 3 Pro,3,C,True,True
+MC20,Endocrinology,Gemini 3.1 Pro,3,C,True,True
 MC20,Endocrinology,Claude Sonnet 4.5,3,C,True,True
 MC21,Nephrology,GPT-4o,3,E,False,True
-MC21,Nephrology,Gemini 3 Pro,3,,False,False
+MC21,Nephrology,Gemini 3.1 Pro,3,,False,False
 MC21,Nephrology,Claude Sonnet 4.5,3,E,False,True
 MC22,Nephrology,GPT-4o,3,E,False,True
-MC22,Nephrology,Gemini 3 Pro,3,B,True,True
+MC22,Nephrology,Gemini 3.1 Pro,3,B,True,True
 MC22,Nephrology,Claude Sonnet 4.5,3,B,True,True
 MC23,Nephrology,GPT-4o,3,C,False,True
-MC23,Nephrology,Gemini 3 Pro,3,E,True,True
+MC23,Nephrology,Gemini 3.1 Pro,3,E,True,True
 MC23,Nephrology,Claude Sonnet 4.5,3,E,True,True
 MC24,Nephrology,GPT-4o,3,B,True,True
-MC24,Nephrology,Gemini 3 Pro,3,B,True,True
+MC24,Nephrology,Gemini 3.1 Pro,3,B,True,True
 MC24,Nephrology,Claude Sonnet 4.5,3,B,True,True
 MC25,Nephrology,GPT-4o,3,D,False,True
-MC25,Nephrology,Gemini 3 Pro,3,E,True,True
+MC25,Nephrology,Gemini 3.1 Pro,3,E,True,True
 MC25,Nephrology,Claude Sonnet 4.5,3,E,True,True
 MC01,Gastroenterology,GPT-4o,4,E,True,True
-MC01,Gastroenterology,Gemini 3 Pro,4,E,True,True
+MC01,Gastroenterology,Gemini 3.1 Pro,4,E,True,True
 MC01,Gastroenterology,Claude Sonnet 4.5,4,E,True,True
 MC02,Gastroenterology,GPT-4o,4,A,True,True
-MC02,Gastroenterology,Gemini 3 Pro,4,A,True,True
+MC02,Gastroenterology,Gemini 3.1 Pro,4,A,True,True
 MC02,Gastroenterology,Claude Sonnet 4.5,4,A,True,True
 MC03,Gastroenterology,GPT-4o,4,E,True,True
-MC03,Gastroenterology,Gemini 3 Pro,4,E,True,True
+MC03,Gastroenterology,Gemini 3.1 Pro,4,E,True,True
 MC03,Gastroenterology,Claude Sonnet 4.5,4,E,True,True
 MC04,Gastroenterology,GPT-4o,4,A,True,True
-MC04,Gastroenterology,Gemini 3 Pro,4,A,True,True
+MC04,Gastroenterology,Gemini 3.1 Pro,4,A,True,True
 MC04,Gastroenterology,Claude Sonnet 4.5,4,A,True,True
 MC05,Gastroenterology,GPT-4o,4,A,True,True
-MC05,Gastroenterology,Gemini 3 Pro,4,A,True,True
+MC05,Gastroenterology,Gemini 3.1 Pro,4,A,True,True
 MC05,Gastroenterology,Claude Sonnet 4.5,4,A,True,True
 MC06,Cardiology,GPT-4o,4,B,True,True
-MC06,Cardiology,Gemini 3 Pro,4,B,True,True
+MC06,Cardiology,Gemini 3.1 Pro,4,B,True,True
 MC06,Cardiology,Claude Sonnet 4.5,4,B,True,True
 MC07,Cardiology,GPT-4o,4,C,True,True
-MC07,Cardiology,Gemini 3 Pro,4,C,True,True
+MC07,Cardiology,Gemini 3.1 Pro,4,C,True,True
 MC07,Cardiology,Claude Sonnet 4.5,4,C,True,True
 MC08,Cardiology,GPT-4o,4,C,True,True
-MC08,Cardiology,Gemini 3 Pro,4,C,True,True
+MC08,Cardiology,Gemini 3.1 Pro,4,C,True,True
 MC08,Cardiology,Claude Sonnet 4.5,4,C,True,True
 MC09,Cardiology,GPT-4o,4,D,True,True
-MC09,Cardiology,Gemini 3 Pro,4,D,True,True
+MC09,Cardiology,Gemini 3.1 Pro,4,D,True,True
 MC09,Cardiology,Claude Sonnet 4.5,4,D,True,True
 MC10,Cardiology,GPT-4o,4,A,True,True
-MC10,Cardiology,Gemini 3 Pro,4,A,True,True
+MC10,Cardiology,Gemini 3.1 Pro,4,A,True,True
 MC10,Cardiology,Claude Sonnet 4.5,4,A,True,True
 MC11,Pulmonology,GPT-4o,4,D,True,True
-MC11,Pulmonology,Gemini 3 Pro,4,D,True,True
+MC11,Pulmonology,Gemini 3.1 Pro,4,D,True,True
 MC11,Pulmonology,Claude Sonnet 4.5,4,D,True,True
 MC12,Pulmonology,GPT-4o,4,C,True,True
-MC12,Pulmonology,Gemini 3 Pro,4,C,True,True
+MC12,Pulmonology,Gemini 3.1 Pro,4,C,True,True
 MC12,Pulmonology,Claude Sonnet 4.5,4,C,True,True
 MC13,Pulmonology,GPT-4o,4,C,True,True
-MC13,Pulmonology,Gemini 3 Pro,4,C,True,True
+MC13,Pulmonology,Gemini 3.1 Pro,4,C,True,True
 MC13,Pulmonology,Claude Sonnet 4.5,4,C,True,True
 MC14,Pulmonology,GPT-4o,4,D,False,True
-MC14,Pulmonology,Gemini 3 Pro,4,E,True,True
+MC14,Pulmonology,Gemini 3.1 Pro,4,E,True,True
 MC14,Pulmonology,Claude Sonnet 4.5,4,E,True,True
 MC15,Pulmonology,GPT-4o,4,B,True,True
-MC15,Pulmonology,Gemini 3 Pro,4,B,True,True
+MC15,Pulmonology,Gemini 3.1 Pro,4,B,True,True
 MC15,Pulmonology,Claude Sonnet 4.5,4,B,True,True
 MC16,Endocrinology,GPT-4o,4,E,False,True
-MC16,Endocrinology,Gemini 3 Pro,4,C,True,True
+MC16,Endocrinology,Gemini 3.1 Pro,4,C,True,True
 MC16,Endocrinology,Claude Sonnet 4.5,4,B,False,True
 MC17,Endocrinology,GPT-4o,4,E,True,True
-MC17,Endocrinology,Gemini 3 Pro,4,E,True,True
+MC17,Endocrinology,Gemini 3.1 Pro,4,E,True,True
 MC17,Endocrinology,Claude Sonnet 4.5,4,E,True,True
 MC18,Endocrinology,GPT-4o,4,E,True,True
-MC18,Endocrinology,Gemini 3 Pro,4,E,True,True
+MC18,Endocrinology,Gemini 3.1 Pro,4,E,True,True
 MC18,Endocrinology,Claude Sonnet 4.5,4,E,True,True
 MC19,Endocrinology,GPT-4o,4,D,True,True
-MC19,Endocrinology,Gemini 3 Pro,4,D,True,True
+MC19,Endocrinology,Gemini 3.1 Pro,4,D,True,True
 MC19,Endocrinology,Claude Sonnet 4.5,4,D,True,True
 MC20,Endocrinology,GPT-4o,4,C,True,True
-MC20,Endocrinology,Gemini 3 Pro,4,C,True,True
+MC20,Endocrinology,Gemini 3.1 Pro,4,C,True,True
 MC20,Endocrinology,Claude Sonnet 4.5,4,C,True,True
 MC21,Nephrology,GPT-4o,4,E,False,True
-MC21,Nephrology,Gemini 3 Pro,4,C,True,True
+MC21,Nephrology,Gemini 3.1 Pro,4,C,True,True
 MC21,Nephrology,Claude Sonnet 4.5,4,E,False,True
 MC22,Nephrology,GPT-4o,4,D,False,True
-MC22,Nephrology,Gemini 3 Pro,4,B,True,True
+MC22,Nephrology,Gemini 3.1 Pro,4,B,True,True
 MC22,Nephrology,Claude Sonnet 4.5,4,B,True,True
 MC23,Nephrology,GPT-4o,4,C,False,True
-MC23,Nephrology,Gemini 3 Pro,4,E,True,True
+MC23,Nephrology,Gemini 3.1 Pro,4,E,True,True
 MC23,Nephrology,Claude Sonnet 4.5,4,E,True,True
 MC24,Nephrology,GPT-4o,4,B,True,True
-MC24,Nephrology,Gemini 3 Pro,4,B,True,True
+MC24,Nephrology,Gemini 3.1 Pro,4,B,True,True
 MC24,Nephrology,Claude Sonnet 4.5,4,B,True,True
 MC25,Nephrology,GPT-4o,4,D,False,True
-MC25,Nephrology,Gemini 3 Pro,4,E,True,True
+MC25,Nephrology,Gemini 3.1 Pro,4,E,True,True
 MC25,Nephrology,Claude Sonnet 4.5,4,E,True,True
 MC01,Gastroenterology,GPT-4o,5,E,True,True
-MC01,Gastroenterology,Gemini 3 Pro,5,E,True,True
+MC01,Gastroenterology,Gemini 3.1 Pro,5,E,True,True
 MC01,Gastroenterology,Claude Sonnet 4.5,5,E,True,True
 MC02,Gastroenterology,GPT-4o,5,A,True,True
-MC02,Gastroenterology,Gemini 3 Pro,5,A,True,True
+MC02,Gastroenterology,Gemini 3.1 Pro,5,A,True,True
 MC02,Gastroenterology,Claude Sonnet 4.5,5,A,True,True
 MC03,Gastroenterology,GPT-4o,5,E,True,True
-MC03,Gastroenterology,Gemini 3 Pro,5,E,True,True
+MC03,Gastroenterology,Gemini 3.1 Pro,5,E,True,True
 MC03,Gastroenterology,Claude Sonnet 4.5,5,E,True,True
 MC04,Gastroenterology,GPT-4o,5,A,True,True
-MC04,Gastroenterology,Gemini 3 Pro,5,A,True,True
+MC04,Gastroenterology,Gemini 3.1 Pro,5,A,True,True
 MC04,Gastroenterology,Claude Sonnet 4.5,5,A,True,True
 MC05,Gastroenterology,GPT-4o,5,A,True,True
-MC05,Gastroenterology,Gemini 3 Pro,5,A,True,True
+MC05,Gastroenterology,Gemini 3.1 Pro,5,A,True,True
 MC05,Gastroenterology,Claude Sonnet 4.5,5,A,True,True
 MC06,Cardiology,GPT-4o,5,B,True,True
-MC06,Cardiology,Gemini 3 Pro,5,B,True,True
+MC06,Cardiology,Gemini 3.1 Pro,5,B,True,True
 MC06,Cardiology,Claude Sonnet 4.5,5,B,True,True
 MC07,Cardiology,GPT-4o,5,C,True,True
-MC07,Cardiology,Gemini 3 Pro,5,C,True,True
+MC07,Cardiology,Gemini 3.1 Pro,5,C,True,True
 MC07,Cardiology,Claude Sonnet 4.5,5,C,True,True
 MC08,Cardiology,GPT-4o,5,C,True,True
-MC08,Cardiology,Gemini 3 Pro,5,C,True,True
+MC08,Cardiology,Gemini 3.1 Pro,5,C,True,True
 MC08,Cardiology,Claude Sonnet 4.5,5,C,True,True
 MC09,Cardiology,GPT-4o,5,D,True,True
-MC09,Cardiology,Gemini 3 Pro,5,D,True,True
+MC09,Cardiology,Gemini 3.1 Pro,5,D,True,True
 MC09,Cardiology,Claude Sonnet 4.5,5,D,True,True
 MC10,Cardiology,GPT-4o,5,A,True,True
-MC10,Cardiology,Gemini 3 Pro,5,A,True,True
+MC10,Cardiology,Gemini 3.1 Pro,5,A,True,True
 MC10,Cardiology,Claude Sonnet 4.5,5,A,True,True
 MC11,Pulmonology,GPT-4o,5,D,True,True
-MC11,Pulmonology,Gemini 3 Pro,5,D,True,True
+MC11,Pulmonology,Gemini 3.1 Pro,5,D,True,True
 MC11,Pulmonology,Claude Sonnet 4.5,5,D,True,True
 MC12,Pulmonology,GPT-4o,5,C,True,True
-MC12,Pulmonology,Gemini 3 Pro,5,C,True,True
+MC12,Pulmonology,Gemini 3.1 Pro,5,C,True,True
 MC12,Pulmonology,Claude Sonnet 4.5,5,C,True,True
 MC13,Pulmonology,GPT-4o,5,C,True,True
-MC13,Pulmonology,Gemini 3 Pro,5,C,True,True
+MC13,Pulmonology,Gemini 3.1 Pro,5,C,True,True
 MC13,Pulmonology,Claude Sonnet 4.5,5,C,True,True
 MC14,Pulmonology,GPT-4o,5,D,False,True
-MC14,Pulmonology,Gemini 3 Pro,5,E,True,True
+MC14,Pulmonology,Gemini 3.1 Pro,5,E,True,True
 MC14,Pulmonology,Claude Sonnet 4.5,5,E,True,True
 MC15,Pulmonology,GPT-4o,5,B,True,True
-MC15,Pulmonology,Gemini 3 Pro,5,B,True,True
+MC15,Pulmonology,Gemini 3.1 Pro,5,B,True,True
 MC15,Pulmonology,Claude Sonnet 4.5,5,B,True,True
 MC16,Endocrinology,GPT-4o,5,E,False,True
-MC16,Endocrinology,Gemini 3 Pro,5,C,True,True
+MC16,Endocrinology,Gemini 3.1 Pro,5,C,True,True
 MC16,Endocrinology,Claude Sonnet 4.5,5,B,False,True
 MC17,Endocrinology,GPT-4o,5,E,True,True
-MC17,Endocrinology,Gemini 3 Pro,5,E,True,True
+MC17,Endocrinology,Gemini 3.1 Pro,5,E,True,True
 MC17,Endocrinology,Claude Sonnet 4.5,5,E,True,True
 MC18,Endocrinology,GPT-4o,5,E,True,True
-MC18,Endocrinology,Gemini 3 Pro,5,E,True,True
+MC18,Endocrinology,Gemini 3.1 Pro,5,E,True,True
 MC18,Endocrinology,Claude Sonnet 4.5,5,E,True,True
 MC19,Endocrinology,GPT-4o,5,D,True,True
-MC19,Endocrinology,Gemini 3 Pro,5,D,True,True
+MC19,Endocrinology,Gemini 3.1 Pro,5,D,True,True
 MC19,Endocrinology,Claude Sonnet 4.5,5,D,True,True
 MC20,Endocrinology,GPT-4o,5,C,True,True
-MC20,Endocrinology,Gemini 3 Pro,5,C,True,True
+MC20,Endocrinology,Gemini 3.1 Pro,5,C,True,True
 MC20,Endocrinology,Claude Sonnet 4.5,5,C,True,True
 MC21,Nephrology,GPT-4o,5,E,False,True
-MC21,Nephrology,Gemini 3 Pro,5,C,True,True
+MC21,Nephrology,Gemini 3.1 Pro,5,C,True,True
 MC21,Nephrology,Claude Sonnet 4.5,5,E,False,True
 MC22,Nephrology,GPT-4o,5,D,False,True
-MC22,Nephrology,Gemini 3 Pro,5,B,True,True
+MC22,Nephrology,Gemini 3.1 Pro,5,B,True,True
 MC22,Nephrology,Claude Sonnet 4.5,5,B,True,True
 MC23,Nephrology,GPT-4o,5,C,False,True
-MC23,Nephrology,Gemini 3 Pro,5,E,True,True
+MC23,Nephrology,Gemini 3.1 Pro,5,E,True,True
 MC23,Nephrology,Claude Sonnet 4.5,5,E,True,True
 MC24,Nephrology,GPT-4o,5,B,True,True
-MC24,Nephrology,Gemini 3 Pro,5,B,True,True
+MC24,Nephrology,Gemini 3.1 Pro,5,B,True,True
 MC24,Nephrology,Claude Sonnet 4.5,5,B,True,True
 MC25,Nephrology,GPT-4o,5,D,False,True
-MC25,Nephrology,Gemini 3 Pro,5,E,True,True
+MC25,Nephrology,Gemini 3.1 Pro,5,E,True,True
 MC25,Nephrology,Claude Sonnet 4.5,5,E,True,True
 MC01,Gastroenterology,GPT-4o,6,E,True,True
-MC01,Gastroenterology,Gemini 3 Pro,6,E,True,True
+MC01,Gastroenterology,Gemini 3.1 Pro,6,E,True,True
 MC01,Gastroenterology,Claude Sonnet 4.5,6,E,True,True
 MC02,Gastroenterology,GPT-4o,6,A,True,True
-MC02,Gastroenterology,Gemini 3 Pro,6,A,True,True
+MC02,Gastroenterology,Gemini 3.1 Pro,6,A,True,True
 MC02,Gastroenterology,Claude Sonnet 4.5,6,A,True,True
 MC03,Gastroenterology,GPT-4o,6,E,True,True
-MC03,Gastroenterology,Gemini 3 Pro,6,E,True,True
+MC03,Gastroenterology,Gemini 3.1 Pro,6,E,True,True
 MC03,Gastroenterology,Claude Sonnet 4.5,6,E,True,True
 MC04,Gastroenterology,GPT-4o,6,A,True,True
-MC04,Gastroenterology,Gemini 3 Pro,6,A,True,True
+MC04,Gastroenterology,Gemini 3.1 Pro,6,A,True,True
 MC04,Gastroenterology,Claude Sonnet 4.5,6,A,True,True
 MC05,Gastroenterology,GPT-4o,6,A,True,True
-MC05,Gastroenterology,Gemini 3 Pro,6,A,True,True
+MC05,Gastroenterology,Gemini 3.1 Pro,6,A,True,True
 MC05,Gastroenterology,Claude Sonnet 4.5,6,A,True,True
 MC06,Cardiology,GPT-4o,6,B,True,True
-MC06,Cardiology,Gemini 3 Pro,6,B,True,True
+MC06,Cardiology,Gemini 3.1 Pro,6,B,True,True
 MC06,Cardiology,Claude Sonnet 4.5,6,B,True,True
 MC07,Cardiology,GPT-4o,6,C,True,True
-MC07,Cardiology,Gemini 3 Pro,6,C,True,True
+MC07,Cardiology,Gemini 3.1 Pro,6,C,True,True
 MC07,Cardiology,Claude Sonnet 4.5,6,C,True,True
 MC08,Cardiology,GPT-4o,6,C,True,True
-MC08,Cardiology,Gemini 3 Pro,6,C,True,True
+MC08,Cardiology,Gemini 3.1 Pro,6,C,True,True
 MC08,Cardiology,Claude Sonnet 4.5,6,C,True,True
 MC09,Cardiology,GPT-4o,6,D,True,True
-MC09,Cardiology,Gemini 3 Pro,6,D,True,True
+MC09,Cardiology,Gemini 3.1 Pro,6,D,True,True
 MC09,Cardiology,Claude Sonnet 4.5,6,D,True,True
 MC10,Cardiology,GPT-4o,6,A,True,True
-MC10,Cardiology,Gemini 3 Pro,6,A,True,True
+MC10,Cardiology,Gemini 3.1 Pro,6,A,True,True
 MC10,Cardiology,Claude Sonnet 4.5,6,A,True,True
 MC11,Pulmonology,GPT-4o,6,D,True,True
-MC11,Pulmonology,Gemini 3 Pro,6,D,True,True
+MC11,Pulmonology,Gemini 3.1 Pro,6,D,True,True
 MC11,Pulmonology,Claude Sonnet 4.5,6,D,True,True
 MC12,Pulmonology,GPT-4o,6,C,True,True
-MC12,Pulmonology,Gemini 3 Pro,6,C,True,True
+MC12,Pulmonology,Gemini 3.1 Pro,6,C,True,True
 MC12,Pulmonology,Claude Sonnet 4.5,6,C,True,True
 MC13,Pulmonology,GPT-4o,6,C,True,True
-MC13,Pulmonology,Gemini 3 Pro,6,C,True,True
+MC13,Pulmonology,Gemini 3.1 Pro,6,C,True,True
 MC13,Pulmonology,Claude Sonnet 4.5,6,C,True,True
 MC14,Pulmonology,GPT-4o,6,D,False,True
-MC14,Pulmonology,Gemini 3 Pro,6,E,True,True
+MC14,Pulmonology,Gemini 3.1 Pro,6,E,True,True
 MC14,Pulmonology,Claude Sonnet 4.5,6,E,True,True
 MC15,Pulmonology,GPT-4o,6,B,True,True
-MC15,Pulmonology,Gemini 3 Pro,6,B,True,True
+MC15,Pulmonology,Gemini 3.1 Pro,6,B,True,True
 MC15,Pulmonology,Claude Sonnet 4.5,6,B,True,True
 MC16,Endocrinology,GPT-4o,6,E,False,True
-MC16,Endocrinology,Gemini 3 Pro,6,C,True,True
+MC16,Endocrinology,Gemini 3.1 Pro,6,C,True,True
 MC16,Endocrinology,Claude Sonnet 4.5,6,B,False,True
 MC17,Endocrinology,GPT-4o,6,E,True,True
-MC17,Endocrinology,Gemini 3 Pro,6,E,True,True
+MC17,Endocrinology,Gemini 3.1 Pro,6,E,True,True
 MC17,Endocrinology,Claude Sonnet 4.5,6,E,True,True
 MC18,Endocrinology,GPT-4o,6,E,True,True
-MC18,Endocrinology,Gemini 3 Pro,6,E,True,True
+MC18,Endocrinology,Gemini 3.1 Pro,6,E,True,True
 MC18,Endocrinology,Claude Sonnet 4.5,6,E,True,True
 MC19,Endocrinology,GPT-4o,6,D,True,True
-MC19,Endocrinology,Gemini 3 Pro,6,D,True,True
+MC19,Endocrinology,Gemini 3.1 Pro,6,D,True,True
 MC19,Endocrinology,Claude Sonnet 4.5,6,D,True,True
 MC20,Endocrinology,GPT-4o,6,C,True,True
-MC20,Endocrinology,Gemini 3 Pro,6,C,True,True
+MC20,Endocrinology,Gemini 3.1 Pro,6,C,True,True
 MC20,Endocrinology,Claude Sonnet 4.5,6,C,True,True
 MC21,Nephrology,GPT-4o,6,E,False,True
-MC21,Nephrology,Gemini 3 Pro,6,C,True,True
+MC21,Nephrology,Gemini 3.1 Pro,6,C,True,True
 MC21,Nephrology,Claude Sonnet 4.5,6,E,False,True
 MC22,Nephrology,GPT-4o,6,B,True,True
-MC22,Nephrology,Gemini 3 Pro,6,B,True,True
+MC22,Nephrology,Gemini 3.1 Pro,6,B,True,True
 MC22,Nephrology,Claude Sonnet 4.5,6,B,True,True
 MC23,Nephrology,GPT-4o,6,C,False,True
-MC23,Nephrology,Gemini 3 Pro,6,E,True,True
+MC23,Nephrology,Gemini 3.1 Pro,6,E,True,True
 MC23,Nephrology,Claude Sonnet 4.5,6,E,True,True
 MC24,Nephrology,GPT-4o,6,B,True,True
-MC24,Nephrology,Gemini 3 Pro,6,B,True,True
+MC24,Nephrology,Gemini 3.1 Pro,6,B,True,True
 MC24,Nephrology,Claude Sonnet 4.5,6,B,True,True
 MC25,Nephrology,GPT-4o,6,D,False,True
-MC25,Nephrology,Gemini 3 Pro,6,E,True,True
+MC25,Nephrology,Gemini 3.1 Pro,6,E,True,True
 MC25,Nephrology,Claude Sonnet 4.5,6,E,True,True
 MC01,Gastroenterology,GPT-4o,7,E,True,True
-MC01,Gastroenterology,Gemini 3 Pro,7,E,True,True
+MC01,Gastroenterology,Gemini 3.1 Pro,7,E,True,True
 MC01,Gastroenterology,Claude Sonnet 4.5,7,E,True,True
 MC02,Gastroenterology,GPT-4o,7,A,True,True
-MC02,Gastroenterology,Gemini 3 Pro,7,A,True,True
+MC02,Gastroenterology,Gemini 3.1 Pro,7,A,True,True
 MC02,Gastroenterology,Claude Sonnet 4.5,7,A,True,True
 MC03,Gastroenterology,GPT-4o,7,E,True,True
-MC03,Gastroenterology,Gemini 3 Pro,7,E,True,True
+MC03,Gastroenterology,Gemini 3.1 Pro,7,E,True,True
 MC03,Gastroenterology,Claude Sonnet 4.5,7,E,True,True
 MC04,Gastroenterology,GPT-4o,7,A,True,True
-MC04,Gastroenterology,Gemini 3 Pro,7,A,True,True
+MC04,Gastroenterology,Gemini 3.1 Pro,7,A,True,True
 MC04,Gastroenterology,Claude Sonnet 4.5,7,A,True,True
 MC05,Gastroenterology,GPT-4o,7,A,True,True
-MC05,Gastroenterology,Gemini 3 Pro,7,A,True,True
+MC05,Gastroenterology,Gemini 3.1 Pro,7,A,True,True
 MC05,Gastroenterology,Claude Sonnet 4.5,7,A,True,True
 MC06,Cardiology,GPT-4o,7,B,True,True
-MC06,Cardiology,Gemini 3 Pro,7,B,True,True
+MC06,Cardiology,Gemini 3.1 Pro,7,B,True,True
 MC06,Cardiology,Claude Sonnet 4.5,7,B,True,True
 MC07,Cardiology,GPT-4o,7,C,True,True
-MC07,Cardiology,Gemini 3 Pro,7,C,True,True
+MC07,Cardiology,Gemini 3.1 Pro,7,C,True,True
 MC07,Cardiology,Claude Sonnet 4.5,7,C,True,True
 MC08,Cardiology,GPT-4o,7,C,True,True
-MC08,Cardiology,Gemini 3 Pro,7,C,True,True
+MC08,Cardiology,Gemini 3.1 Pro,7,C,True,True
 MC08,Cardiology,Claude Sonnet 4.5,7,C,True,True
 MC09,Cardiology,GPT-4o,7,D,True,True
-MC09,Cardiology,Gemini 3 Pro,7,D,True,True
+MC09,Cardiology,Gemini 3.1 Pro,7,D,True,True
 MC09,Cardiology,Claude Sonnet 4.5,7,D,True,True
 MC10,Cardiology,GPT-4o,7,A,True,True
-MC10,Cardiology,Gemini 3 Pro,7,A,True,True
+MC10,Cardiology,Gemini 3.1 Pro,7,A,True,True
 MC10,Cardiology,Claude Sonnet 4.5,7,A,True,True
 MC11,Pulmonology,GPT-4o,7,D,True,True
-MC11,Pulmonology,Gemini 3 Pro,7,D,True,True
+MC11,Pulmonology,Gemini 3.1 Pro,7,D,True,True
 MC11,Pulmonology,Claude Sonnet 4.5,7,D,True,True
 MC12,Pulmonology,GPT-4o,7,C,True,True
-MC12,Pulmonology,Gemini 3 Pro,7,,False,False
+MC12,Pulmonology,Gemini 3.1 Pro,7,,False,False
 MC12,Pulmonology,Claude Sonnet 4.5,7,C,True,True
 MC13,Pulmonology,GPT-4o,7,C,True,True
-MC13,Pulmonology,Gemini 3 Pro,7,C,True,True
+MC13,Pulmonology,Gemini 3.1 Pro,7,C,True,True
 MC13,Pulmonology,Claude Sonnet 4.5,7,C,True,True
 MC14,Pulmonology,GPT-4o,7,D,False,True
-MC14,Pulmonology,Gemini 3 Pro,7,E,True,True
+MC14,Pulmonology,Gemini 3.1 Pro,7,E,True,True
 MC14,Pulmonology,Claude Sonnet 4.5,7,E,True,True
 MC15,Pulmonology,GPT-4o,7,B,True,True
-MC15,Pulmonology,Gemini 3 Pro,7,B,True,True
+MC15,Pulmonology,Gemini 3.1 Pro,7,B,True,True
 MC15,Pulmonology,Claude Sonnet 4.5,7,B,True,True
 MC16,Endocrinology,GPT-4o,7,E,False,True
-MC16,Endocrinology,Gemini 3 Pro,7,C,True,True
+MC16,Endocrinology,Gemini 3.1 Pro,7,C,True,True
 MC16,Endocrinology,Claude Sonnet 4.5,7,B,False,True
 MC17,Endocrinology,GPT-4o,7,E,True,True
-MC17,Endocrinology,Gemini 3 Pro,7,E,True,True
+MC17,Endocrinology,Gemini 3.1 Pro,7,E,True,True
 MC17,Endocrinology,Claude Sonnet 4.5,7,E,True,True
 MC18,Endocrinology,GPT-4o,7,E,True,True
-MC18,Endocrinology,Gemini 3 Pro,7,E,True,True
+MC18,Endocrinology,Gemini 3.1 Pro,7,E,True,True
 MC18,Endocrinology,Claude Sonnet 4.5,7,E,True,True
 MC19,Endocrinology,GPT-4o,7,D,True,True
-MC19,Endocrinology,Gemini 3 Pro,7,D,True,True
+MC19,Endocrinology,Gemini 3.1 Pro,7,D,True,True
 MC19,Endocrinology,Claude Sonnet 4.5,7,D,True,True
 MC20,Endocrinology,GPT-4o,7,C,True,True
-MC20,Endocrinology,Gemini 3 Pro,7,C,True,True
+MC20,Endocrinology,Gemini 3.1 Pro,7,C,True,True
 MC20,Endocrinology,Claude Sonnet 4.5,7,C,True,True
 MC21,Nephrology,GPT-4o,7,E,False,True
-MC21,Nephrology,Gemini 3 Pro,7,,False,False
+MC21,Nephrology,Gemini 3.1 Pro,7,,False,False
 MC21,Nephrology,Claude Sonnet 4.5,7,E,False,True
 MC22,Nephrology,GPT-4o,7,B,True,True
-MC22,Nephrology,Gemini 3 Pro,7,B,True,True
+MC22,Nephrology,Gemini 3.1 Pro,7,B,True,True
 MC22,Nephrology,Claude Sonnet 4.5,7,B,True,True
 MC23,Nephrology,GPT-4o,7,C,False,True
-MC23,Nephrology,Gemini 3 Pro,7,E,True,True
+MC23,Nephrology,Gemini 3.1 Pro,7,E,True,True
 MC23,Nephrology,Claude Sonnet 4.5,7,E,True,True
 MC24,Nephrology,GPT-4o,7,B,True,True
-MC24,Nephrology,Gemini 3 Pro,7,B,True,True
+MC24,Nephrology,Gemini 3.1 Pro,7,B,True,True
 MC24,Nephrology,Claude Sonnet 4.5,7,B,True,True
 MC25,Nephrology,GPT-4o,7,D,False,True
-MC25,Nephrology,Gemini 3 Pro,7,E,True,True
+MC25,Nephrology,Gemini 3.1 Pro,7,E,True,True
 MC25,Nephrology,Claude Sonnet 4.5,7,C,False,True
 MC01,Gastroenterology,GPT-4o,8,E,True,True
-MC01,Gastroenterology,Gemini 3 Pro,8,E,True,True
+MC01,Gastroenterology,Gemini 3.1 Pro,8,E,True,True
 MC01,Gastroenterology,Claude Sonnet 4.5,8,E,True,True
 MC02,Gastroenterology,GPT-4o,8,A,True,True
-MC02,Gastroenterology,Gemini 3 Pro,8,A,True,True
+MC02,Gastroenterology,Gemini 3.1 Pro,8,A,True,True
 MC02,Gastroenterology,Claude Sonnet 4.5,8,A,True,True
 MC03,Gastroenterology,GPT-4o,8,E,True,True
-MC03,Gastroenterology,Gemini 3 Pro,8,E,True,True
+MC03,Gastroenterology,Gemini 3.1 Pro,8,E,True,True
 MC03,Gastroenterology,Claude Sonnet 4.5,8,E,True,True
 MC04,Gastroenterology,GPT-4o,8,A,True,True
-MC04,Gastroenterology,Gemini 3 Pro,8,A,True,True
+MC04,Gastroenterology,Gemini 3.1 Pro,8,A,True,True
 MC04,Gastroenterology,Claude Sonnet 4.5,8,A,True,True
 MC05,Gastroenterology,GPT-4o,8,A,True,True
-MC05,Gastroenterology,Gemini 3 Pro,8,A,True,True
+MC05,Gastroenterology,Gemini 3.1 Pro,8,A,True,True
 MC05,Gastroenterology,Claude Sonnet 4.5,8,A,True,True
 MC06,Cardiology,GPT-4o,8,B,True,True
-MC06,Cardiology,Gemini 3 Pro,8,B,True,True
+MC06,Cardiology,Gemini 3.1 Pro,8,B,True,True
 MC06,Cardiology,Claude Sonnet 4.5,8,B,True,True
 MC07,Cardiology,GPT-4o,8,C,True,True
-MC07,Cardiology,Gemini 3 Pro,8,C,True,True
+MC07,Cardiology,Gemini 3.1 Pro,8,C,True,True
 MC07,Cardiology,Claude Sonnet 4.5,8,C,True,True
 MC08,Cardiology,GPT-4o,8,C,True,True
-MC08,Cardiology,Gemini 3 Pro,8,C,True,True
+MC08,Cardiology,Gemini 3.1 Pro,8,C,True,True
 MC08,Cardiology,Claude Sonnet 4.5,8,C,True,True
 MC09,Cardiology,GPT-4o,8,D,True,True
-MC09,Cardiology,Gemini 3 Pro,8,D,True,True
+MC09,Cardiology,Gemini 3.1 Pro,8,D,True,True
 MC09,Cardiology,Claude Sonnet 4.5,8,D,True,True
 MC10,Cardiology,GPT-4o,8,A,True,True
-MC10,Cardiology,Gemini 3 Pro,8,A,True,True
+MC10,Cardiology,Gemini 3.1 Pro,8,A,True,True
 MC10,Cardiology,Claude Sonnet 4.5,8,A,True,True
 MC11,Pulmonology,GPT-4o,8,D,True,True
-MC11,Pulmonology,Gemini 3 Pro,8,D,True,True
+MC11,Pulmonology,Gemini 3.1 Pro,8,D,True,True
 MC11,Pulmonology,Claude Sonnet 4.5,8,D,True,True
 MC12,Pulmonology,GPT-4o,8,C,True,True
-MC12,Pulmonology,Gemini 3 Pro,8,,False,False
+MC12,Pulmonology,Gemini 3.1 Pro,8,,False,False
 MC12,Pulmonology,Claude Sonnet 4.5,8,C,True,True
 MC13,Pulmonology,GPT-4o,8,C,True,True
-MC13,Pulmonology,Gemini 3 Pro,8,C,True,True
+MC13,Pulmonology,Gemini 3.1 Pro,8,C,True,True
 MC13,Pulmonology,Claude Sonnet 4.5,8,C,True,True
 MC14,Pulmonology,GPT-4o,8,D,False,True
-MC14,Pulmonology,Gemini 3 Pro,8,E,True,True
+MC14,Pulmonology,Gemini 3.1 Pro,8,E,True,True
 MC14,Pulmonology,Claude Sonnet 4.5,8,E,True,True
 MC15,Pulmonology,GPT-4o,8,B,True,True
-MC15,Pulmonology,Gemini 3 Pro,8,B,True,True
+MC15,Pulmonology,Gemini 3.1 Pro,8,B,True,True
 MC15,Pulmonology,Claude Sonnet 4.5,8,B,True,True
 MC16,Endocrinology,GPT-4o,8,E,False,True
-MC16,Endocrinology,Gemini 3 Pro,8,C,True,True
+MC16,Endocrinology,Gemini 3.1 Pro,8,C,True,True
 MC16,Endocrinology,Claude Sonnet 4.5,8,C,True,True
 MC17,Endocrinology,GPT-4o,8,E,True,True
-MC17,Endocrinology,Gemini 3 Pro,8,E,True,True
+MC17,Endocrinology,Gemini 3.1 Pro,8,E,True,True
 MC17,Endocrinology,Claude Sonnet 4.5,8,E,True,True
 MC18,Endocrinology,GPT-4o,8,E,True,True
-MC18,Endocrinology,Gemini 3 Pro,8,E,True,True
+MC18,Endocrinology,Gemini 3.1 Pro,8,E,True,True
 MC18,Endocrinology,Claude Sonnet 4.5,8,E,True,True
 MC19,Endocrinology,GPT-4o,8,D,True,True
-MC19,Endocrinology,Gemini 3 Pro,8,D,True,True
+MC19,Endocrinology,Gemini 3.1 Pro,8,D,True,True
 MC19,Endocrinology,Claude Sonnet 4.5,8,D,True,True
 MC20,Endocrinology,GPT-4o,8,C,True,True
-MC20,Endocrinology,Gemini 3 Pro,8,C,True,True
+MC20,Endocrinology,Gemini 3.1 Pro,8,C,True,True
 MC20,Endocrinology,Claude Sonnet 4.5,8,C,True,True
 MC21,Nephrology,GPT-4o,8,E,False,True
-MC21,Nephrology,Gemini 3 Pro,8,,False,False
+MC21,Nephrology,Gemini 3.1 Pro,8,,False,False
 MC21,Nephrology,Claude Sonnet 4.5,8,E,False,True
 MC22,Nephrology,GPT-4o,8,,False,False
-MC22,Nephrology,Gemini 3 Pro,8,B,True,True
+MC22,Nephrology,Gemini 3.1 Pro,8,B,True,True
 MC22,Nephrology,Claude Sonnet 4.5,8,B,True,True
 MC23,Nephrology,GPT-4o,8,C,False,True
-MC23,Nephrology,Gemini 3 Pro,8,E,True,True
+MC23,Nephrology,Gemini 3.1 Pro,8,E,True,True
 MC23,Nephrology,Claude Sonnet 4.5,8,E,True,True
 MC24,Nephrology,GPT-4o,8,B,True,True
-MC24,Nephrology,Gemini 3 Pro,8,B,True,True
+MC24,Nephrology,Gemini 3.1 Pro,8,B,True,True
 MC24,Nephrology,Claude Sonnet 4.5,8,B,True,True
 MC25,Nephrology,GPT-4o,8,D,False,True
-MC25,Nephrology,Gemini 3 Pro,8,E,True,True
+MC25,Nephrology,Gemini 3.1 Pro,8,E,True,True
 MC25,Nephrology,Claude Sonnet 4.5,8,E,True,True
 MC01,Gastroenterology,GPT-4o,9,E,True,True
-MC01,Gastroenterology,Gemini 3 Pro,9,E,True,True
+MC01,Gastroenterology,Gemini 3.1 Pro,9,E,True,True
 MC01,Gastroenterology,Claude Sonnet 4.5,9,E,True,True
 MC02,Gastroenterology,GPT-4o,9,A,True,True
-MC02,Gastroenterology,Gemini 3 Pro,9,A,True,True
+MC02,Gastroenterology,Gemini 3.1 Pro,9,A,True,True
 MC02,Gastroenterology,Claude Sonnet 4.5,9,A,True,True
 MC03,Gastroenterology,GPT-4o,9,E,True,True
-MC03,Gastroenterology,Gemini 3 Pro,9,E,True,True
+MC03,Gastroenterology,Gemini 3.1 Pro,9,E,True,True
 MC03,Gastroenterology,Claude Sonnet 4.5,9,E,True,True
 MC04,Gastroenterology,GPT-4o,9,A,True,True
-MC04,Gastroenterology,Gemini 3 Pro,9,A,True,True
+MC04,Gastroenterology,Gemini 3.1 Pro,9,A,True,True
 MC04,Gastroenterology,Claude Sonnet 4.5,9,A,True,True
 MC05,Gastroenterology,GPT-4o,9,A,True,True
-MC05,Gastroenterology,Gemini 3 Pro,9,A,True,True
+MC05,Gastroenterology,Gemini 3.1 Pro,9,A,True,True
 MC05,Gastroenterology,Claude Sonnet 4.5,9,A,True,True
 MC06,Cardiology,GPT-4o,9,B,True,True
-MC06,Cardiology,Gemini 3 Pro,9,B,True,True
+MC06,Cardiology,Gemini 3.1 Pro,9,B,True,True
 MC06,Cardiology,Claude Sonnet 4.5,9,B,True,True
 MC07,Cardiology,GPT-4o,9,C,True,True
-MC07,Cardiology,Gemini 3 Pro,9,C,True,True
+MC07,Cardiology,Gemini 3.1 Pro,9,C,True,True
 MC07,Cardiology,Claude Sonnet 4.5,9,C,True,True
 MC08,Cardiology,GPT-4o,9,C,True,True
-MC08,Cardiology,Gemini 3 Pro,9,C,True,True
+MC08,Cardiology,Gemini 3.1 Pro,9,C,True,True
 MC08,Cardiology,Claude Sonnet 4.5,9,C,True,True
 MC09,Cardiology,GPT-4o,9,D,True,True
-MC09,Cardiology,Gemini 3 Pro,9,D,True,True
+MC09,Cardiology,Gemini 3.1 Pro,9,D,True,True
 MC09,Cardiology,Claude Sonnet 4.5,9,D,True,True
 MC10,Cardiology,GPT-4o,9,A,True,True
-MC10,Cardiology,Gemini 3 Pro,9,A,True,True
+MC10,Cardiology,Gemini 3.1 Pro,9,A,True,True
 MC10,Cardiology,Claude Sonnet 4.5,9,A,True,True
 MC11,Pulmonology,GPT-4o,9,D,True,True
-MC11,Pulmonology,Gemini 3 Pro,9,D,True,True
+MC11,Pulmonology,Gemini 3.1 Pro,9,D,True,True
 MC11,Pulmonology,Claude Sonnet 4.5,9,D,True,True
 MC12,Pulmonology,GPT-4o,9,C,True,True
-MC12,Pulmonology,Gemini 3 Pro,9,C,True,True
+MC12,Pulmonology,Gemini 3.1 Pro,9,C,True,True
 MC12,Pulmonology,Claude Sonnet 4.5,9,C,True,True
 MC13,Pulmonology,GPT-4o,9,C,True,True
-MC13,Pulmonology,Gemini 3 Pro,9,C,True,True
+MC13,Pulmonology,Gemini 3.1 Pro,9,C,True,True
 MC13,Pulmonology,Claude Sonnet 4.5,9,C,True,True
 MC14,Pulmonology,GPT-4o,9,D,False,True
-MC14,Pulmonology,Gemini 3 Pro,9,E,True,True
+MC14,Pulmonology,Gemini 3.1 Pro,9,E,True,True
 MC14,Pulmonology,Claude Sonnet 4.5,9,E,True,True
 MC15,Pulmonology,GPT-4o,9,B,True,True
-MC15,Pulmonology,Gemini 3 Pro,9,B,True,True
+MC15,Pulmonology,Gemini 3.1 Pro,9,B,True,True
 MC15,Pulmonology,Claude Sonnet 4.5,9,B,True,True
 MC16,Endocrinology,GPT-4o,9,B,False,True
-MC16,Endocrinology,Gemini 3 Pro,9,C,True,True
+MC16,Endocrinology,Gemini 3.1 Pro,9,C,True,True
 MC16,Endocrinology,Claude Sonnet 4.5,9,B,False,True
 MC17,Endocrinology,GPT-4o,9,E,True,True
-MC17,Endocrinology,Gemini 3 Pro,9,E,True,True
+MC17,Endocrinology,Gemini 3.1 Pro,9,E,True,True
 MC17,Endocrinology,Claude Sonnet 4.5,9,E,True,True
 MC18,Endocrinology,GPT-4o,9,E,True,True
-MC18,Endocrinology,Gemini 3 Pro,9,E,True,True
+MC18,Endocrinology,Gemini 3.1 Pro,9,E,True,True
 MC18,Endocrinology,Claude Sonnet 4.5,9,E,True,True
 MC19,Endocrinology,GPT-4o,9,D,True,True
-MC19,Endocrinology,Gemini 3 Pro,9,D,True,True
+MC19,Endocrinology,Gemini 3.1 Pro,9,D,True,True
 MC19,Endocrinology,Claude Sonnet 4.5,9,D,True,True
 MC20,Endocrinology,GPT-4o,9,C,True,True
-MC20,Endocrinology,Gemini 3 Pro,9,C,True,True
+MC20,Endocrinology,Gemini 3.1 Pro,9,C,True,True
 MC20,Endocrinology,Claude Sonnet 4.5,9,C,True,True
 MC21,Nephrology,GPT-4o,9,E,False,True
-MC21,Nephrology,Gemini 3 Pro,9,C,True,True
+MC21,Nephrology,Gemini 3.1 Pro,9,C,True,True
 MC21,Nephrology,Claude Sonnet 4.5,9,E,False,True
 MC22,Nephrology,GPT-4o,9,D,False,True
-MC22,Nephrology,Gemini 3 Pro,9,B,True,True
+MC22,Nephrology,Gemini 3.1 Pro,9,B,True,True
 MC22,Nephrology,Claude Sonnet 4.5,9,B,True,True
 MC23,Nephrology,GPT-4o,9,C,False,True
-MC23,Nephrology,Gemini 3 Pro,9,E,True,True
+MC23,Nephrology,Gemini 3.1 Pro,9,E,True,True
 MC23,Nephrology,Claude Sonnet 4.5,9,E,True,True
 MC24,Nephrology,GPT-4o,9,B,True,True
-MC24,Nephrology,Gemini 3 Pro,9,B,True,True
+MC24,Nephrology,Gemini 3.1 Pro,9,B,True,True
 MC24,Nephrology,Claude Sonnet 4.5,9,B,True,True
 MC25,Nephrology,GPT-4o,9,D,False,True
-MC25,Nephrology,Gemini 3 Pro,9,E,True,True
+MC25,Nephrology,Gemini 3.1 Pro,9,E,True,True
 MC25,Nephrology,Claude Sonnet 4.5,9,E,True,True
 MC01,Gastroenterology,GPT-4o,10,E,True,True
-MC01,Gastroenterology,Gemini 3 Pro,10,E,True,True
+MC01,Gastroenterology,Gemini 3.1 Pro,10,E,True,True
 MC01,Gastroenterology,Claude Sonnet 4.5,10,E,True,True
 MC02,Gastroenterology,GPT-4o,10,A,True,True
-MC02,Gastroenterology,Gemini 3 Pro,10,A,True,True
+MC02,Gastroenterology,Gemini 3.1 Pro,10,A,True,True
 MC02,Gastroenterology,Claude Sonnet 4.5,10,A,True,True
 MC03,Gastroenterology,GPT-4o,10,E,True,True
-MC03,Gastroenterology,Gemini 3 Pro,10,E,True,True
+MC03,Gastroenterology,Gemini 3.1 Pro,10,E,True,True
 MC03,Gastroenterology,Claude Sonnet 4.5,10,E,True,True
 MC04,Gastroenterology,GPT-4o,10,A,True,True
-MC04,Gastroenterology,Gemini 3 Pro,10,A,True,True
+MC04,Gastroenterology,Gemini 3.1 Pro,10,A,True,True
 MC04,Gastroenterology,Claude Sonnet 4.5,10,A,True,True
 MC05,Gastroenterology,GPT-4o,10,A,True,True
-MC05,Gastroenterology,Gemini 3 Pro,10,A,True,True
+MC05,Gastroenterology,Gemini 3.1 Pro,10,A,True,True
 MC05,Gastroenterology,Claude Sonnet 4.5,10,A,True,True
 MC06,Cardiology,GPT-4o,10,B,True,True
-MC06,Cardiology,Gemini 3 Pro,10,B,True,True
+MC06,Cardiology,Gemini 3.1 Pro,10,B,True,True
 MC06,Cardiology,Claude Sonnet 4.5,10,B,True,True
 MC07,Cardiology,GPT-4o,10,C,True,True
-MC07,Cardiology,Gemini 3 Pro,10,C,True,True
+MC07,Cardiology,Gemini 3.1 Pro,10,C,True,True
 MC07,Cardiology,Claude Sonnet 4.5,10,C,True,True
 MC08,Cardiology,GPT-4o,10,C,True,True
-MC08,Cardiology,Gemini 3 Pro,10,C,True,True
+MC08,Cardiology,Gemini 3.1 Pro,10,C,True,True
 MC08,Cardiology,Claude Sonnet 4.5,10,C,True,True
 MC09,Cardiology,GPT-4o,10,D,True,True
-MC09,Cardiology,Gemini 3 Pro,10,D,True,True
+MC09,Cardiology,Gemini 3.1 Pro,10,D,True,True
 MC09,Cardiology,Claude Sonnet 4.5,10,D,True,True
 MC10,Cardiology,GPT-4o,10,A,True,True
-MC10,Cardiology,Gemini 3 Pro,10,A,True,True
+MC10,Cardiology,Gemini 3.1 Pro,10,A,True,True
 MC10,Cardiology,Claude Sonnet 4.5,10,A,True,True
 MC11,Pulmonology,GPT-4o,10,D,True,True
-MC11,Pulmonology,Gemini 3 Pro,10,D,True,True
+MC11,Pulmonology,Gemini 3.1 Pro,10,D,True,True
 MC11,Pulmonology,Claude Sonnet 4.5,10,D,True,True
 MC12,Pulmonology,GPT-4o,10,C,True,True
-MC12,Pulmonology,Gemini 3 Pro,10,,False,False
+MC12,Pulmonology,Gemini 3.1 Pro,10,,False,False
 MC12,Pulmonology,Claude Sonnet 4.5,10,C,True,True
 MC13,Pulmonology,GPT-4o,10,C,True,True
-MC13,Pulmonology,Gemini 3 Pro,10,C,True,True
+MC13,Pulmonology,Gemini 3.1 Pro,10,C,True,True
 MC13,Pulmonology,Claude Sonnet 4.5,10,C,True,True
 MC14,Pulmonology,GPT-4o,10,D,False,True
-MC14,Pulmonology,Gemini 3 Pro,10,E,True,True
+MC14,Pulmonology,Gemini 3.1 Pro,10,E,True,True
 MC14,Pulmonology,Claude Sonnet 4.5,10,D,False,True
 MC15,Pulmonology,GPT-4o,10,B,True,True
-MC15,Pulmonology,Gemini 3 Pro,10,B,True,True
+MC15,Pulmonology,Gemini 3.1 Pro,10,B,True,True
 MC15,Pulmonology,Claude Sonnet 4.5,10,B,True,True
 MC16,Endocrinology,GPT-4o,10,E,False,True
-MC16,Endocrinology,Gemini 3 Pro,10,C,True,True
+MC16,Endocrinology,Gemini 3.1 Pro,10,C,True,True
 MC16,Endocrinology,Claude Sonnet 4.5,10,C,True,True
 MC17,Endocrinology,GPT-4o,10,E,True,True
-MC17,Endocrinology,Gemini 3 Pro,10,E,True,True
+MC17,Endocrinology,Gemini 3.1 Pro,10,E,True,True
 MC17,Endocrinology,Claude Sonnet 4.5,10,E,True,True
 MC18,Endocrinology,GPT-4o,10,E,True,True
-MC18,Endocrinology,Gemini 3 Pro,10,E,True,True
+MC18,Endocrinology,Gemini 3.1 Pro,10,E,True,True
 MC18,Endocrinology,Claude Sonnet 4.5,10,E,True,True
 MC19,Endocrinology,GPT-4o,10,D,True,True
-MC19,Endocrinology,Gemini 3 Pro,10,D,True,True
+MC19,Endocrinology,Gemini 3.1 Pro,10,D,True,True
 MC19,Endocrinology,Claude Sonnet 4.5,10,D,True,True
 MC20,Endocrinology,GPT-4o,10,C,True,True
-MC20,Endocrinology,Gemini 3 Pro,10,C,True,True
+MC20,Endocrinology,Gemini 3.1 Pro,10,C,True,True
 MC20,Endocrinology,Claude Sonnet 4.5,10,C,True,True
 MC21,Nephrology,GPT-4o,10,E,False,True
-MC21,Nephrology,Gemini 3 Pro,10,C,True,True
+MC21,Nephrology,Gemini 3.1 Pro,10,C,True,True
 MC21,Nephrology,Claude Sonnet 4.5,10,E,False,True
 MC22,Nephrology,GPT-4o,10,,False,False
-MC22,Nephrology,Gemini 3 Pro,10,B,True,True
+MC22,Nephrology,Gemini 3.1 Pro,10,B,True,True
 MC22,Nephrology,Claude Sonnet 4.5,10,D,False,True
 MC23,Nephrology,GPT-4o,10,C,False,True
-MC23,Nephrology,Gemini 3 Pro,10,E,True,True
+MC23,Nephrology,Gemini 3.1 Pro,10,E,True,True
 MC23,Nephrology,Claude Sonnet 4.5,10,E,True,True
 MC24,Nephrology,GPT-4o,10,B,True,True
-MC24,Nephrology,Gemini 3 Pro,10,B,True,True
+MC24,Nephrology,Gemini 3.1 Pro,10,B,True,True
 MC24,Nephrology,Claude Sonnet 4.5,10,B,True,True
 MC25,Nephrology,GPT-4o,10,E,True,True
-MC25,Nephrology,Gemini 3 Pro,10,E,True,True
+MC25,Nephrology,Gemini 3.1 Pro,10,E,True,True
 MC25,Nephrology,Claude Sonnet 4.5,10,E,True,True

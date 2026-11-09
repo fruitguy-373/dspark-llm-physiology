@@ -1,4 +1,4 @@
-﻿domain,Gemini 3 Pro,Claude Sonnet 4.5,GPT-4o,p:Gem-Cla,p:Gem-GPT,p:Cla-GPT
+﻿domain,Gemini 3.1 Pro,Claude Sonnet 4.5,GPT-4o,p:Gem-Cla,p:Gem-GPT,p:Cla-GPT
 1.Accuracy,4.745,4.578,3.659,1.9e-05,1.1e-64,1.0e-55
 2.Relevance,4.566,4.029,3.781,8.7e-31,1.6e-41,5.1e-04
 3.Evidence,4.679,4.549,3.584,2.1e-04,3.6e-73,1.0e-63

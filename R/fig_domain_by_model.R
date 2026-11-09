@@ -7,7 +7,7 @@
 #
 # Data (data/ folder):
 #   - domain_by_model.csv
-#     columns: domain, Gemini 3 Pro, Claude Sonnet 4.5, GPT-4o, p:Gem-Cla, p:Gem-GPT, p:Cla-GPT
+#     columns: domain, Gemini 3.1 Pro, Claude Sonnet 4.5, GPT-4o, p:Gem-Cla, p:Gem-GPT, p:Cla-GPT
 #     domain values: "1.Accuracy" to "6.Safety"  (the p columns are not used)
 # =============================================================================
 

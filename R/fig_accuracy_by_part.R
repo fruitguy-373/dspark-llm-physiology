@@ -6,7 +6,7 @@
 #
 # Data (data/ folder):
 #   - mcq_accuracy_by_part.csv
-#     columns: part, Claude Sonnet 4.5, GPT-4o, Gemini 3 Pro  (values in %)
+#     columns: part, Claude Sonnet 4.5, GPT-4o, Gemini 3.1 Pro  (values in %)
 #     rows: Gastroenterology, Cardiology, Pulmonology, Nephrology, Endocrinology, Overall
 #
 # 5 multiple-choice items per division × 10 repeated runs = 50 responses per model.
