@@ -1,5 +1,5 @@
 # =============================================================================
-# fig_overall_scores.R  — overall score distribution by model: humans (13 pooled) vs LLM judge (S Figure 2)
+# fig_overall_scores.R  — overall score distribution by model: humans (13 pooled) vs LLM Judge (S Figure 2)
 #
 # Two groups on the x axis (Human / LLM Judge), each with three model box plots + item points (35)
 # one point = one response (human: mean of the 13 raters, judge: judge score)

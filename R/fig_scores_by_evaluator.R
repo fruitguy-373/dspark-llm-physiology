@@ -1,7 +1,7 @@
 # =============================================================================
 # fig_scores_by_evaluator.R  — score distribution by rater group for each model (S Figure 3)
 #
-# Three panels (one per model) × three rater groups (professors / students / LLM judge)
+# Three panels (one per model) × three rater groups (professors / students / LLM Judge)
 # Box plots + small points (one point = one rating: 105 professor, 350 student, 35 judge ratings per model)
 # Each panel shows the P value of the rater-group effect from the LMM
 #   → output/(format)/scores_by_evaluator_group

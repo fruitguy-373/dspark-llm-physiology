@@ -40,7 +40,7 @@ mcq   <- rd("mcq_graded_750.csv")
 bge   <- rd("bge_m3_reproducibility.csv")
 
 QTYPE_MCQ <- "multiple-choice"
-QTYPE_SA  <- "open-ended"
+QTYPE_SA  <- "short-answer"
 REF_MODEL <- "GPT-4o"                                  # reference model (for ORs and coefficients)
 LEVELS_REF <- c(REF_MODEL, setdiff(MODEL_ORDER, REF_MODEL))
 
@@ -135,7 +135,7 @@ for (pr in dz_pairs) {
 # 1-5. Mean (SD) by item type and model × item type interaction (LRT, ML estimation)
 for (qt in c(QTYPE_MCQ, QTYPE_SA)) {
   d <- human[human$qtype == qt, ]
-  lab <- if (qt == QTYPE_MCQ) "Multiple-choice" else "Open-ended"
+  lab <- if (qt == QTYPE_MCQ) "Multiple-choice" else "Short-answer"
   for (m in MODEL_ORDER) {
     v <- d$mean_score[d$model == m]
     add(S1, paste0(lab, " mean (SD)"), m, mean(v), method = sprintf("rating level, n = %d", nrow(d)), text = msd(v))
@@ -174,16 +174,16 @@ run_gee <- function(d, label, item) {
 }
 run_gee(mcq, "all 750 responses", "Multiple-choice accuracy GEE")
 
-# 1-8. Accuracy by division and GEE for nephrology
+# 1-8. Accuracy by organ system and GEE for the renal system
 for (pt in names(PART_LABELS)) {
   for (m in MODEL_ORDER) {
     v <- mcq$correct[mcq$part == pt & mcq$model == m]
-    add(S1, "Accuracy by division (%)", paste(PART_LABELS[[pt]], m, sep = " / "), 100 * mean(v),
+    add(S1, "Accuracy by organ system (%)", paste(PART_LABELS[[pt]], m, sep = " / "), 100 * mean(v),
         method = sprintf("n = %d", length(v)), text = sprintf("%.0f%%", 100 * mean(v)))
   }
 }
-renal <- names(PART_LABELS)[PART_LABELS == "Nephrology"]
-run_gee(mcq[mcq$part == renal, ], "nephrology, 150 responses", "Nephrology accuracy GEE")
+renal <- "Renal"  # organ system value in the data
+run_gee(mcq[mcq$part == renal, ], "renal, 150 responses", "Renal accuracy GEE")
 
 
 # =============================================================================
@@ -379,7 +379,7 @@ tab <- data.frame(
   Model                 = MODEL_ORDER,
   `Human mean (SD)`     = sapply(MODEL_ORDER, function(m) get_txt("Human rating mean (SD)", m)),
   `MCQ mean (SD)`       = sapply(MODEL_ORDER, function(m) get_txt("Multiple-choice mean (SD)", m)),
-  `SA mean (SD)`        = sapply(MODEL_ORDER, function(m) get_txt("Open-ended mean (SD)", m)),
+  `SA mean (SD)`        = sapply(MODEL_ORDER, function(m) get_txt("Short-answer mean (SD)", m)),
   `LLM Judge mean (SD)` = sapply(MODEL_ORDER, function(m) get_txt("Group mean (SD)", paste("LLM Judge", m, sep = " / "))),
   `MCQ accuracy`        = sapply(MODEL_ORDER, function(m) get_txt("Multiple-choice accuracy (%)", m)),
   `d_z vs GPT-4o`       = sapply(MODEL_ORDER, function(m)

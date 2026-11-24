@@ -1,7 +1,7 @@
 # =============================================================================
-# fig_evaluator_agreement.R  — model scores by rater group (A) + agreement between rater groups (B) (Figure 3)
+# fig_evaluator_agreement.R  — model scores by rater group (A) + rank correlation and agreement between rater groups (B) (Figure 3)
 #
-#   A. Mean model score for professors / students / LLM judge (grouped bars, y axis 1–5)
+#   A. Mean model score for professors / students / LLM Judge (grouped bars, y axis 1–5)
 #   B. Spearman rho and ICC(2,1) for professor–student, professor–judge, student–judge (grouped bars, 0–1)
 #   → the two panels are combined top (A) and bottom (B), with 95% CI error bars in B
 #     (item-level bootstrap)  → output/(format)/evaluator_agreement_ci
@@ -9,7 +9,7 @@
 # Data (data/ folder):
 #   - tidy_human_eval.csv  : individual human ratings (13 raters × 105 responses = 1,365 rows; not public)
 #       columns used: evaluator, role (professor/student), qid, model, mean_score
-#   - llm_judge_tidy.csv   : LLM judge ratings (105 responses)
+#   - llm_judge_tidy.csv   : LLM Judge ratings (105 responses)
 #       columns used: qid, model, mean_score
 #
 # Calculation:
@@ -153,7 +153,7 @@ fig_a <- ggplot(grp) +
 #   → pairs are compared within a coefficient (rho and ICC measure different things and are not compared directly)
 # Bar width is the same as in panel A (three bars per group)
 METRIC_AXIS_LABELS <- c(
-  "Spearman \u03c1" = "Spearman \u03c1\n(rank agreement)",
+  "Spearman \u03c1" = "Spearman \u03c1\n(rank correlation)",
   "ICC(2,1)"        = "ICC(2,1)\n(absolute agreement)"
 )
 agr$pair <- factor(agr$pair, levels = names(PAIR_COLORS))
@@ -175,7 +175,7 @@ panel_b <- function(with_ci) {
     scale_y_continuous(limits = c(0, if (with_ci) 1.1 else 1.0),
                        breaks = seq(0, 1, by = 0.2), expand = c(0, 0)) +
     labs(x = NULL,
-         y = if (with_ci) "Agreement Coefficient (95% CI)" else "Agreement Coefficient",
+         y = if (with_ci) "Coefficient (95% CI)" else "Coefficient",
          fill = NULL) +
     theme_paper() +
     theme(legend.position = "top")

@@ -24,14 +24,14 @@ MODEL_COLORS <- c(
 )
 
 
-# ---- Division names and order -----------------------------------------------
-# Division value in the data → label shown in figures (shown in this order on the x axis)
+# ---- Organ system names and order --------------------------------------------
+# Organ system value in the data → label shown in figures (shown in this order on the x axis)
 PART_LABELS <- c(
-  "Gastroenterology" = "Gastroenterology",
-  "Cardiology"       = "Cardiology",
-  "Pulmonology"      = "Pulmonology",
-  "Nephrology"       = "Nephrology",
-  "Endocrinology"    = "Endocrinology"
+  "Gastrointestinal" = "Gastrointestinal",
+  "Cardiovascular"   = "Cardiovascular",
+  "Respiratory"      = "Respiratory",
+  "Renal"            = "Renal",
+  "Endocrine"        = "Endocrine"
 )
 
 

@@ -1,5 +1,5 @@
 # =============================================================================
-# fig_judge_vs_human.R  — score difference between the LLM judge and human raters by domain (S Figure 4)
+# fig_judge_vs_human.R  — score difference between the LLM Judge and human raters by domain (S Figure 4)
 #
 # y axis: 6 rating domains + Overall,  x axis: judge − human score difference
 # Two points per domain: vs professors and vs students
