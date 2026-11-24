@@ -1,8 +1,8 @@
 # Codebook
 
-Column definitions for the files in `data/`. Item IDs: `MC01`–`MC25` (multiple-choice), `SA01`–`SA10` (open-ended).
-Divisions (`part`): Gastroenterology, Cardiology, Pulmonology, Nephrology, Endocrinology.
-Item types (`qtype`): `multiple-choice`, `open-ended`. Items and responses were in Korean; all values in these files are in English.
+Column definitions for the files in `data/`. Question IDs: `MC01`–`MC25` (multiple-choice), `SA01`–`SA10` (short-answer).
+Organ systems (`part`): Gastrointestinal, Cardiovascular, Respiratory, Renal, Endocrine.
+Question types (`qtype`): `multiple-choice`, `short-answer`. Questions and responses were in Korean; all values in these files are in English.
 Models (`model`): `Claude Sonnet 4.5`, `GPT-4o`, `Gemini 3.1 Pro`. Gemini was called as `gemini-3-pro-preview`, which pointed to `gemini-3.1-pro-preview` during data collection; the answer-generation app (`app/`) labels it "Gemini 3 Pro".
 
 ## Rating rubric (12 criteria, each scored 1–5)
@@ -24,18 +24,18 @@ Models (`model`): `Claude Sonnet 4.5`, `GPT-4o`, `Gemini 3.1 Pro`. Gemini was ca
 
 Domain scores are the mean of their criteria: Accuracy = mean(Q1, Q2), Relevance = mean(Q3, Q4), Evidence = mean(Q5, Q6),
 Clarity = mean(Q7, Q8), Utility = mean(Q9, Q10, Q11), Safety = Q12.
-The overall `mean_score` is the mean of all 12 criteria (not the mean of the six domain scores).
+The overall score (`mean_score`) is the mean of all 12 criteria (not the mean of the six domain scores).
 
-## `llm_judge_tidy.csv` (LLM judge ratings; one row per response; 105 rows)
+## `llm_judge_tidy.csv` (LLM Judge ratings; one row per response; 105 rows)
 
 | Column | Description |
 |---|---|
-| `qid` | Item ID |
-| `qtype` | `multiple-choice` / `open-ended` |
-| `part` | Division |
+| `qid` | Question ID |
+| `qtype` | `multiple-choice` / `short-answer` |
+| `part` | Organ system |
 | `model` | Model name |
 | `Q1`–`Q12` | Criterion scores (1–5) |
-| `mean_score` | Mean of Q1–Q12 |
+| `mean_score` | Overall score: mean of Q1–Q12 |
 | `1.Accuracy` … `6.Safety` | Domain scores: Accuracy, Relevance, Evidence, Clarity, Utility, Safety |
 
 The individual human ratings (`tidy_human_eval.csv`, 13 raters × 105 responses) are not included.
@@ -44,7 +44,7 @@ The individual human ratings (`tidy_human_eval.csv`, 13 raters × 105 responses)
 
 | Column | Description |
 |---|---|
-| `qid`, `part`, `model` | Item, division, model |
+| `qid`, `part`, `model` | Question, organ system, model |
 | `run` | Repeat number (1–10) |
 | `choice` | Option extracted from the response |
 | `correct` | Whether the extracted option is correct |
@@ -54,7 +54,7 @@ The individual human ratings (`tidy_human_eval.csv`, 13 raters × 105 responses)
 
 | Column | Description |
 |---|---|
-| `Question ID`, `Model` | Item and model |
+| `Question ID`, `Model` | Question and model |
 | `Run Count` | Number of repeated responses (10) |
 | `Mean Similarity` | Mean cosine similarity of the 45 response pairs (rounded to 4 decimals) |
 | `Std Dev` | SD of the 45 pairwise similarities (population SD) |
@@ -63,5 +63,5 @@ The individual human ratings (`tidy_human_eval.csv`, 13 raters × 105 responses)
 `Question ID`, `Model`, `Run A`, `Run B` (repeat numbers), `Cosine Similarity`.
 
 ## Summary files
-- `mcq_accuracy_by_part.csv`: accuracy (%) by division and model, plus an overall row
-- `domain_by_model.csv`: mean domain score by model from the human ratings (faculty and students combined; pairwise *p* columns are from an earlier analysis and are not reported)
+- `mcq_accuracy_by_part.csv`: accuracy (%) by organ system and model, plus an overall row
+- `domain_by_model.csv`: mean domain score by model from the human ratings (professors and students combined; pairwise *p* columns are from an earlier analysis and are not reported)
