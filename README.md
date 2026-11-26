@@ -3,8 +3,8 @@
 Analysis code and data for the manuscript *[title to be added]*.
 
 Three LLMs (Gemini 3.1 Pro, Claude Sonnet 4.5, GPT-4o) answered 35 physiology questions (25 multiple-choice, 10 short-answer) in Korean.
-Responses were rated by 3 physiology professors, 10 second-year medical students, and an LLM Judge (GPT-5.5 Thinking) using a 12-criterion rubric (6 domains, 5-point scale).
-Each question was answered 10 times per model; the first run was rated, and all 10 runs were used to assess multiple-choice accuracy and response consistency.
+Responses were rated by 3 physiology professors, 10 fourth-year medical students in a six-year medical program, and an LLM Judge (GPT-5.5 Thinking) using a 12-criterion rubric (6 domains, 5-point scale).
+Each question was answered 10 times per model; the first run was rated, and all 10 runs were used to assess multiple-choice accuracy and response reproducibility.
 
 > **Question texts and the multiple-choice answer key** are in Supplementary Table 1 of the article.
 > **Not included:** model responses and the individual human ratings (professor and student raters).
@@ -16,7 +16,7 @@ Each question was answered 10 times per model; the first run was rated, and all 
    (same system prompt, temperature 0.2, maximum 4,096 tokens) and exported the results.
    All 35 questions were run 10 times per model (`Run All 35 Questions` run 10 times; 1,050 responses).
    The first run (105 responses = 35 questions × 3 models) was used for rating, and all 10 runs were used
-   for multiple-choice accuracy and response consistency.
+   for multiple-choice accuracy and response reproducibility.
    Gemini was called with the model ID `gemini-3-pro-preview`, which Google has pointed to `gemini-3.1-pro-preview` since 9 March 2026,
    so the Gemini responses (generated 8–14 May 2026) came from Gemini 3.1 Pro. The app and its exports label this model "Gemini 3 Pro".
 2. **Ratings.** Professors, students, and the LLM Judge rated the 105 responses with model names masked (Model A/B/C).
@@ -24,7 +24,7 @@ Each question was answered 10 times per model; the first run was rated, and all 
 3. **Multiple-choice grading.** The answer key (Supplementary Table 1) was confirmed by the research team against physiology textbooks.
    The selected option was extracted from each of the 10 repeated responses with a rule-based pattern matcher
    (`python/extract_mcq_choice.py`) and compared with the key → `mcq_graded_750.csv`.
-4. **Consistency.** BGE-M3 cosine similarity of all response pairs (`python/bge_m3_reproducibility.ipynb`).
+4. **Reproducibility.** BGE-M3 cosine similarity of all response pairs (`python/bge_m3_reproducibility.ipynb`).
 
 Step 1 can be repeated with the app in `app/` (own API keys required). Steps 2–4 require the model responses, which are not public.
 
@@ -55,7 +55,7 @@ CITATION.cff           how to cite
 | S Figure 2 | Overall score distribution by model: human evaluation vs LLM Judge | `fig_overall_scores.R` | `overall_scores_human_judge` |
 | S Figure 3 | Score distribution by rater group | `fig_scores_by_evaluator.R` | `scores_by_evaluator_group` |
 | S Figure 4 | LLM Judge − human score difference by domain | `fig_judge_vs_human.R` | `judge_vs_human_by_domain` |
-| S Figure 5 | Consistency of 10 repeated responses (BGE-M3) | `fig_reproducibility.R` | `reproducibility_bge_m3` |
+| S Figure 5 | Reproducibility of 10 repeated responses (BGE-M3) | `fig_reproducibility.R` | `reproducibility_bge_m3` |
 | S Table 5 | Scores and multiple-choice accuracy by model | `results_numbers.R` | `tables/table_model_summary.csv` |
 | S Table 6 | Domain scores by model | `results_numbers.R` | `tables/results_numbers.csv` |
 | Results text | All reported numbers | `results_numbers.R` | `tables/results_numbers.csv`, `tables/domain_lmm_posthoc.csv` |
