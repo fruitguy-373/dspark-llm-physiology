@@ -6,7 +6,7 @@
 #   2. By rating domain      : domain × model mean (SD), domain-wise LMM
 #   3. Between rater groups  : group mean (SD), group-effect LMM, within-group ICC, between-group rho and ICC (95% CI)
 #   4. Judge − human         : score difference by domain, 95% CI, Wilcoxon P
-#   5. Response consistency  : BGE-M3 similarity median [IQR]
+#   5. Response reproducibility: BGE-M3 similarity median [IQR]
 #
 # Output (output/tables/, saved with a UTF-8 BOM so Excel opens them correctly):
 #   - results_numbers.csv     : all numbers (section / item / target / value / 95% CI / P / method / text)
@@ -352,9 +352,9 @@ for (no in names(ROWS)) {
 
 
 # =============================================================================
-# 5. Response consistency (BGE-M3)
+# 5. Response reproducibility (BGE-M3)
 # =============================================================================
-S5 <- "5. Response consistency"
+S5 <- "5. Response reproducibility"
 for (m in MODEL_ORDER) {
   v <- bge[["Mean Similarity"]][bge[["Model"]] == m]
   q <- quantile(v, c(.25, .5, .75))

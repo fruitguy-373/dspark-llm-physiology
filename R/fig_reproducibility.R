@@ -1,5 +1,5 @@
 # =============================================================================
-# fig_reproducibility.R  — consistency of repeated responses (S Figure 5)
+# fig_reproducibility.R  — reproducibility of repeated responses (S Figure 5)
 #
 # Mean cosine similarity among the 10 repeated responses to each item,
 # shown as box plots by model + item points (35).
@@ -48,7 +48,7 @@ plot_reproducibility <- function(df, method_label, y_range, y_step) {
   }
 
   title_text <- if (SHOW_TITLE) {
-    paste0("Answer Consistency Across 10 Repeated Runs (", method_label, ")")
+    paste0("Response Reproducibility Across 10 Repeated Runs (", method_label, ")")
   } else {
     NULL
   }

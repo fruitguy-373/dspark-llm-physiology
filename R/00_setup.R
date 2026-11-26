@@ -12,8 +12,8 @@ library(ggplot2)
 
 
 # ---- Model order and colors -------------------------------------------------
-# Order: left-to-right order on the x axis
-MODEL_ORDER <- c("Claude Sonnet 4.5", "GPT-4o", "Gemini 3.1 Pro")
+# Order: left-to-right order on the x axis and legend order; models are in score order (as in S Tables 5–6 and Results)
+MODEL_ORDER <- c("Gemini 3.1 Pro", "Claude Sonnet 4.5", "GPT-4o")
 
 # Colors are matched to model names (a color follows its model if the order changes)
 # Okabe-Ito palette (colorblind-safe). All data colors are taken from this palette
